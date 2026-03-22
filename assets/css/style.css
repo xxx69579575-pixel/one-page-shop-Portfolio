@@ -1,0 +1,149 @@
+/* ============================================
+   淨居家 — 居家清潔一頁式銷售頁
+   品牌色彩與全域樣式
+   ============================================ */
+
+/* --- CSS 自訂變數 --- */
+:root {
+  /* 主色：清新綠 */
+  --color-primary:       #2D8B55;
+  --color-primary-light: #4CAF75;
+  --color-primary-pale:  #E8F5EE;
+  --color-primary-dark:  #1A5C38;
+
+  /* 輔色：白 / 淺灰 */
+  --color-white:         #FFFFFF;
+  --color-gray-50:       #F9FAFB;
+  --color-gray-100:      #F3F4F6;
+  --color-gray-800:      #1F2937;
+  --color-gray-900:      #111827;
+
+  /* 強調色：暖黃 */
+  --color-accent:        #FBBF24;
+  --color-accent-hover:  #F59E0B;
+
+  /* 警示色：紅 */
+  --color-danger:        #EF4444;
+
+  /* 字型 */
+  --font-base:  '"Noto Sans TC", sans-serif';
+  --font-mono:  '"Courier New", monospace';
+
+  /* 間距基準（8px 系統） */
+  --space-1:  0.25rem;  /* 4px  */
+  --space-2:  0.5rem;   /* 8px  */
+  --space-3:  0.75rem;  /* 12px */
+  --space-4:  1rem;     /* 16px */
+  --space-6:  1.5rem;   /* 24px */
+  --space-8:  2rem;     /* 32px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+
+  /* 圓角 */
+  --radius-sm:  0.5rem;
+  --radius-md:  1rem;
+  --radius-lg:  1.5rem;
+  --radius-xl:  2rem;
+  --radius-full: 9999px;
+
+  /* 陰影 */
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.10);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.12);
+
+  /* 過渡 */
+  --transition-base: all 0.2s ease;
+}
+
+/* --- 全域重置 --- */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Noto Sans TC", sans-serif;
+  color: var(--color-gray-800);
+  background-color: var(--color-white);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* --- CTA 按鈕共用樣式 --- */
+.cta-btn {
+  display: inline-block;
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transition-base);
+  letter-spacing: 0.025em;
+}
+
+.cta-btn:active {
+  transform: scale(0.97);
+}
+
+/* --- FAQ 展開/收合動畫 --- */
+.faq-content {
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+  overflow: hidden;
+}
+
+.faq-content.open {
+  display: block !important;
+}
+
+.faq-icon.rotate {
+  transform: rotate(45deg);
+}
+
+/* --- 倒數計時器 --- */
+#countdown-timer,
+#countdown-timer-2,
+#countdown-timer-3 {
+  font-family: "Courier New", monospace;
+  letter-spacing: 0.05em;
+}
+
+/* --- 平滑錨點捲動偏移（固定導覽列補償） --- */
+section[id] {
+  scroll-margin-top: 0;
+}
+
+/* --- 數字亮點響應式 --- */
+@media (max-width: 640px) {
+  .text-5xl {
+    font-size: 2.5rem;
+  }
+}
+
+/* --- 卡片 Hover 效果增強 --- */
+.hover\:shadow-md:hover {
+  box-shadow: var(--shadow-md);
+}
+
+/* --- 品牌漸層背景輔助類別 --- */
+.bg-brand-gradient {
+  background: linear-gradient(
+    135deg,
+    var(--color-primary-dark) 0%,
+    var(--color-primary) 50%,
+    var(--color-primary-light) 100%
+  );
+}
+
+/* --- 圖片佔位區塊 --- */
+.img-placeholder {
+  background-color: var(--color-primary-pale);
+  border: 2px dashed var(--color-primary-light);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  font-size: 0.875rem;
+  min-height: 200px;
+}

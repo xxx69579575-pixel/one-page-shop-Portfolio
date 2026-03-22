@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>淨居家｜專業居家清潔解決方案</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              green: '#2D8B55',
+              light: '#4CAF75',
+              pale: '#E8F5EE',
+              dark: '#1A5C38',
+            }
+          },
+          fontFamily: {
+            sans: ['"Noto Sans TC"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+</head>
+<body class="font-sans text-gray-800 bg-white">
+
+  <!-- ═══════════════════════════════════════════
+       Section 1: Hero — 英雄區塊
+  ════════════════════════════════════════════ -->
+  <section id="hero" class="relative bg-gradient-to-br from-brand-dark via-brand-green to-brand-light min-h-screen flex items-center overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute top-10 left-10 w-64 h-64 rounded-full bg-white"></div>
+      <div class="absolute bottom-20 right-20 w-96 h-96 rounded-full bg-white"></div>
+    </div>
+    <div class="container mx-auto px-6 py-20 relative z-10 text-white">
+      <div class="max-w-3xl">
+        <!-- 倒數計時橫幅 -->
+        <div class="inline-block bg-yellow-400 text-gray-900 text-sm font-bold px-4 py-2 rounded-full mb-6">
+          🔥 限時優惠倒數：<span id="countdown-timer" class="font-mono">23:59:59</span>
+        </div>
+        <h1 class="text-5xl md:text-6xl font-black leading-tight mb-6">
+          讓你的家<br />
+          <span class="text-yellow-300">煥然一新</span><br />
+          只需 15 分鐘
+        </h1>
+        <p class="text-xl md:text-2xl text-green-100 mb-8 leading-relaxed">
+          淨居家 — 專為現代忙碌家庭設計的<strong>天然濃縮清潔組合</strong>，<br />
+          一瓶抵五瓶，去污除菌不傷手，讓清潔變得輕鬆愉快。
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#pricing" class="cta-btn bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-bold text-lg px-8 py-4 rounded-full text-center transition-all transform hover:scale-105 shadow-lg"
+             data-cta="hero-primary">
+            立即搶購優惠組 →
+          </a>
+          <a href="#solution" class="border-2 border-white text-white hover:bg-white hover:text-brand-green font-semibold text-lg px-8 py-4 rounded-full text-center transition-all">
+            了解更多
+          </a>
+        </div>
+        <p class="mt-4 text-green-200 text-sm">✅ 免運費出貨　✅ 30 天無條件退換　✅ 超過 50,000 個家庭使用中</p>
+      </div>
+    </div>
+    <!-- 產品示意圖佔位 -->
+    <div class="hidden lg:block absolute right-10 top-1/2 -translate-y-1/2 w-80 h-80 bg-white/20 rounded-3xl flex items-center justify-center">
+      <div class="text-center text-white/60">
+        <div class="text-6xl mb-2">🧴</div>
+        <p class="text-sm">產品主視覺圖</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       Section 2: 痛點共鳴
+  ════════════════════════════════════════════ -->
+  <section id="pain-points" class="py-20 bg-gray-50">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-12">
+        <p class="text-brand-green font-semibold text-lg mb-2">你是否也有這些困擾？</p>
+        <h2 class="text-4xl font-black text-gray-900">清潔，真的讓你身心俱疲</h2>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-red-100">
+          <div class="text-4xl mb-4">😩</div>
+          <h3 class="font-bold text-lg mb-2 text-gray-800">每週末都花 3 小時大掃除</h3>
+          <p class="text-gray-500 text-sm">假日根本無法休息，清潔佔用了所有親子時光與個人空間。</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-red-100">
+          <div class="text-4xl mb-4">🤧</div>
+          <h3 class="font-bold text-lg mb-2 text-gray-800">市售清潔劑刺鼻又傷手</h3>
+          <p class="text-gray-500 text-sm">化學味道讓人頭暈，用完皮膚發癢乾裂，家人更擔心殘留問題。</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-red-100">
+          <div class="text-4xl mb-4">💸</div>
+          <h3 class="font-bold text-lg mb-2 text-gray-800">各種清潔劑買一堆，效果卻差強人意</h3>
+          <p class="text-gray-500 text-sm">浴室一瓶、廚房一瓶、地板又一瓶，花了大錢還沒徹底乾淨。</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-red-100">
+          <div class="text-4xl mb-4">😰</div>
+          <h3 class="font-bold text-lg mb-2 text-gray-800">頑固油污、水垢怎麼刷都洗不掉</h3>
+          <p class="text-gray-500 text-sm">爐台油漬、馬桶水垢、磁磚縫隙——每次清潔都是一場惡戰。</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-red-100">
+          <div class="text-4xl mb-4">🌿</div>
+          <h3 class="font-bold text-lg mb-2 text-gray-800">想用天然產品，卻擔心清潔力不夠</h3>
+          <p class="text-gray-500 text-sm">標榜天然的產品往往需要反覆刷洗，比一般清潔劑還費力。</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow-sm border border-red-100">
+          <div class="text-4xl mb-4">📦</div>
+          <h3 class="font-bold text-lg mb-2 text-gray-800">清潔用品佔滿整個收納空間</h3>
+          <p class="text-gray-500 text-sm">浴室、廚房、陽台各放一堆瓶瓶罐罐，家裡反而更亂更雜。</p>
+        </div>
+      </div>
+      <div class="text-center mt-12">
+        <p class="text-2xl font-bold text-gray-700">如果你有以上任何一點困擾，</p>
+        <p class="text-3xl font-black text-brand-green mt-2">「淨居家」就是為你而生的！</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       Section 3: 解決方案
+  ════════════════════════════════════════════ -->
+  <section id="solution" class="py-20 bg-white">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-16">
+        <p class="text-brand-green font-semibold text-lg mb-2">重新定義居家清潔</p>
+        <h2 class="text-4xl font-black text-gray-900">一套搞定全屋，<span class="text-brand-green">天然高效</span>不妥協</h2>
+        <p class="text-gray-500 mt-4 text-lg max-w-2xl mx-auto">淨居家採用植萃酵素配方，結合國際認證的天然界面活性劑，清潔力媲美傳統化學清潔劑，卻對皮膚與環境零負擔。</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-12 items-center max-w-5xl mx-auto">
+        <!-- 解決方案圖示佔位 -->
+        <div class="bg-brand-pale rounded-3xl p-10 text-center">
+          <div class="text-8xl mb-4">🌱</div>
+          <p class="text-gray-400 text-sm">產品實拍圖 / 使用情境圖</p>
+        </div>
+        <div class="space-y-6">
+          <div class="flex gap-4 items-start">
+            <div class="w-12 h-12 bg-brand-pale rounded-xl flex items-center justify-center flex-shrink-0">
+              <span class="text-2xl">⚡</span>
+            </div>
+            <div>
+              <h3 class="font-bold text-lg mb-1">15 分鐘完成全屋清潔</h3>
+              <p class="text-gray-500">高濃縮配方，用量減少 80%，清潔效率大幅提升，讓你把時間留給真正重要的事。</p>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-12 h-12 bg-brand-pale rounded-xl flex items-center justify-center flex-shrink-0">
+              <span class="text-2xl">🌿</span>
+            </div>
+            <div>
+              <h3 class="font-bold text-lg mb-1">植萃天然，安心無毒</h3>
+              <p class="text-gray-500">通過 SGS 檢驗無毒認證，無刺鼻氣味，清潔後無需再次沖洗，寵物與嬰兒都能安心使用。</p>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-12 h-12 bg-brand-pale rounded-xl flex items-center justify-center flex-shrink-0">
+              <span class="text-2xl">💎</span>
+            </div>
+            <div>
+              <h3 class="font-bold text-lg mb-1">一瓶多用，全屋通吃</h3>
+              <p class="text-gray-500">廚房、浴室、地板、玻璃全適用，一組取代五種清潔劑，收納空間立刻清爽一半。</p>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="w-12 h-12 bg-brand-pale rounded-xl flex items-center justify-center flex-shrink-0">
+              <span class="text-2xl">🔬</span>
+            </div>
+            <div>
+              <h3 class="font-bold text-lg mb-1">酵素科技，深層除菌</h3>
+              <p class="text-gray-500">獨家植萃酵素配方，深層分解油脂與異味，殺菌率達 99.9%，讓家不只看起來乾淨，更真正衛生。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       Section 4: 核心利益與功能
+  ════════════════════════════════════════════ -->
+  <section id="features" class="py-20 bg-brand-pale">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-16">
+        <p class="text-brand-green font-semibold text-lg mb-2">核心功能亮點</p>
+        <h2 class="text-4xl font-black text-gray-900">淨居家能為你做什麼？</h2>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto mb-16">
+        <div class="bg-white rounded-2xl p-6 text-center shadow-sm hover:shadow-md transition-shadow">
+          <div class="text-5xl mb-4">🍳</div>
+          <h3 class="font-bold text-lg mb-2">廚房除油神器</h3>
+          <p class="text-gray-500 text-sm">瞬間溶解頑固油污，爐台、抽油煙機一噴即淨，告別每次清洗的惡夢。</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 text-center shadow-sm hover:shadow-md transition-shadow">
+          <div class="text-5xl mb-4">🚿</div>
+          <h3 class="font-bold text-lg mb-2">浴室水垢剋星</h3>
+          <p class="text-gray-500 text-sm">有效溶解頑固水垢與皂垢，磁磚、水龍頭、蓮蓬頭煥然一新。</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 text-center shadow-sm hover:shadow-md transition-shadow">
+          <div class="text-5xl mb-4">🪟</div>
+          <h3 class="font-bold text-lg mb-2">玻璃無痕亮潔</h3>
+          <p class="text-gray-500 text-sm">專利無痕配方，清潔玻璃與鏡面不留水痕，明亮剔透像全新一樣。</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 text-center shadow-sm hover:shadow-md transition-shadow">
+          <div class="text-5xl mb-4">🌸</div>
+          <h3 class="font-bold text-lg mb-2">持久清香除臭</h3>
+          <p class="text-gray-500 text-sm">天然植萃香氛，清潔後留下淡雅清新氣息，讓家充滿好味道。</p>
+        </div>
+      </div>
+      <!-- Before / After 比較 -->
+      <div class="max-w-4xl mx-auto bg-white rounded-3xl p-8 shadow-sm">
+        <h3 class="text-2xl font-bold text-center mb-8">使用前 vs 使用後</h3>
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="bg-red-50 rounded-2xl p-6 border border-red-200">
+            <h4 class="font-bold text-red-600 mb-4 text-center">❌ 使用前</h4>
+            <ul class="space-y-3 text-sm text-gray-600">
+              <li class="flex items-center gap-2"><span class="text-red-400">✗</span> 每次清潔需要 3 小時以上</li>
+              <li class="flex items-center gap-2"><span class="text-red-400">✗</span> 油污水垢反覆清洗仍頑固殘留</li>
+              <li class="flex items-center gap-2"><span class="text-red-400">✗</span> 化學清潔劑讓皮膚過敏乾裂</li>
+              <li class="flex items-center gap-2"><span class="text-red-400">✗</span> 一堆清潔產品塞滿收納空間</li>
+              <li class="flex items-center gap-2"><span class="text-red-400">✗</span> 擔心化學殘留影響家人健康</li>
+            </ul>
+          </div>
+          <div class="bg-green-50 rounded-2xl p-6 border border-green-200">
+            <h4 class="font-bold text-brand-green mb-4 text-center">✅ 使用後</h4>
+            <ul class="space-y-3 text-sm text-gray-600">
+              <li class="flex items-center gap-2"><span class="text-brand-green">✓</span> 15 分鐘輕鬆完成全屋清潔</li>
+              <li class="flex items-center gap-2"><span class="text-brand-green">✓</span> 頑固油污水垢一噴即溶</li>
+              <li class="flex items-center gap-2"><span class="text-brand-green">✓</span> 植萃天然成分，護膚不傷手</li>
+              <li class="flex items-center gap-2"><span class="text-brand-green">✓</span> 一組取代五種，收納超清爽</li>
+              <li class="flex items-center gap-2"><span class="text-brand-green">✓</span> SGS 無毒認證，全家安心使用</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       Section 5: 信任背書
+  ════════════════════════════════════════════ -->
+  <section id="trust" class="py-20 bg-white">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-16">
+        <p class="text-brand-green font-semibold text-lg mb-2">真實口碑</p>
+        <h2 class="text-4xl font-black text-gray-900">超過 50,000 個家庭的選擇</h2>
+      </div>
+      <!-- 數字亮點 -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto mb-16">
+        <div class="text-center">
+          <div class="text-5xl font-black text-brand-green mb-2">5萬+</div>
+          <p class="text-gray-500 text-sm">滿意用戶</p>
+        </div>
+        <div class="text-center">
+          <div class="text-5xl font-black text-brand-green mb-2">4.9</div>
+          <p class="text-gray-500 text-sm">平均評分（滿 5 分）</p>
+        </div>
+        <div class="text-center">
+          <div class="text-5xl font-black text-brand-green mb-2">99.9%</div>
+          <p class="text-gray-500 text-sm">殺菌除菌率</p>
+        </div>
+        <div class="text-center">
+          <div class="text-5xl font-black text-brand-green mb-2">SGS</div>
+          <p class="text-gray-500 text-sm">國際無毒認證</p>
+        </div>
+      </div>
+      <!-- 用戶評價 -->
+      <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto mb-16">
+        <div class="bg-brand-pale rounded-2xl p-6">
+          <div class="flex text-yellow-400 mb-3">★★★★★</div>
+          <p class="text-gray-700 mb-4 text-sm leading-relaxed">「用了一週就完全回不去了！以前廚房清潔要半小時，現在 5 分鐘搞定，而且完全沒有刺鼻味道，真的超推薦給有小孩的家庭！」</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-brand-green rounded-full flex items-center justify-center text-white font-bold text-sm">陳</div>
+            <div>
+              <p class="font-semibold text-sm">陳小姐</p>
+              <p class="text-gray-400 text-xs">雙寶媽媽・台北市</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-brand-pale rounded-2xl p-6">
+          <div class="flex text-yellow-400 mb-3">★★★★★</div>
+          <p class="text-gray-700 mb-4 text-sm leading-relaxed">「我有濕疹體質，之前用清潔劑手都會發癢，改用淨居家之後完全沒有這問題！效果還比以前強，浴室水垢一下就掉了，超神奇！」</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-brand-green rounded-full flex items-center justify-center text-white font-bold text-sm">林</div>
+            <div>
+              <p class="font-semibold text-sm">林先生</p>
+              <p class="text-gray-400 text-xs">上班族・新北市</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-brand-pale rounded-2xl p-6">
+          <div class="flex text-yellow-400 mb-3">★★★★★</div>
+          <p class="text-gray-700 mb-4 text-sm leading-relaxed">「一組真的用好久！濃縮配方加水稀釋，一瓶用了三個月還沒用完。算下來比買一堆單瓶便宜多了，而且什麼都能洗，收納清爽很多！」</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-brand-green rounded-full flex items-center justify-center text-white font-bold text-sm">王</div>
+            <div>
+              <p class="font-semibold text-sm">王太太</p>
+              <p class="text-gray-400 text-xs">家庭主婦・台中市</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 媒體/認證背書 -->
+      <div class="max-w-4xl mx-auto">
+        <p class="text-center text-gray-400 text-sm mb-6">媒體報導 & 認證</p>
+        <div class="flex flex-wrap justify-center items-center gap-8 opacity-40">
+          <div class="bg-gray-200 rounded-lg px-6 py-3 text-gray-500 font-bold">媒體 A</div>
+          <div class="bg-gray-200 rounded-lg px-6 py-3 text-gray-500 font-bold">媒體 B</div>
+          <div class="bg-gray-200 rounded-lg px-6 py-3 text-gray-500 font-bold">SGS 認證</div>
+          <div class="bg-gray-200 rounded-lg px-6 py-3 text-gray-500 font-bold">ISO 標章</div>
+          <div class="bg-gray-200 rounded-lg px-6 py-3 text-gray-500 font-bold">媒體 C</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       Section 6: 產品方案與價格
+  ════════════════════════════════════════════ -->
+  <section id="pricing" class="py-20 bg-gray-50">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-16">
+        <p class="text-brand-green font-semibold text-lg mb-2">限時優惠方案</p>
+        <h2 class="text-4xl font-black text-gray-900">選擇最適合你的組合</h2>
+        <div class="mt-4 inline-block bg-red-100 text-red-600 font-bold px-4 py-2 rounded-full text-sm">
+          ⏰ 限時特價倒數：<span id="countdown-timer-2" class="font-mono">23:59:59</span>
+        </div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <!-- 方案一：嘗鮮組 -->
+        <div class="bg-white rounded-3xl p-8 shadow-sm border border-gray-200">
+          <div class="text-center mb-6">
+            <h3 class="text-xl font-bold mb-2">嘗鮮體驗組</h3>
+            <p class="text-gray-500 text-sm mb-4">適合第一次嘗試的家庭</p>
+            <div class="text-gray-400 line-through text-lg">NT$ 980</div>
+            <div class="text-4xl font-black text-gray-800">NT$ 599</div>
+            <p class="text-brand-green text-sm font-semibold mt-1">省下 NT$ 381</p>
+          </div>
+          <ul class="space-y-3 text-sm text-gray-600 mb-8">
+            <li class="flex items-center gap-2"><span class="text-brand-green">✓</span> 植萃全效清潔劑 300ml × 1</li>
+            <li class="flex items-center gap-2"><span class="text-brand-green">✓</span> 浴室除垢噴霧 250ml × 1</li>
+            <li class="flex items-center gap-2"><span class="text-brand-green">✓</span> 超細纖維抹布 × 2</li>
+            <li class="flex items-center gap-2"><span class="text-gray-300">✗</span> <span class="text-gray-400">補充包（不含）</span></li>
+          </ul>
+          <a href="#" class="cta-btn block w-full bg-gray-100 hover:bg-gray-200 text-gray-800 font-bold text-center py-3 rounded-xl transition-all"
+             data-cta="pricing-basic">
+            選擇此方案
+          </a>
+        </div>
+        <!-- 方案二：最熱銷（推薦） -->
+        <div class="bg-brand-green rounded-3xl p-8 shadow-xl text-white relative transform scale-105">
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-yellow-400 text-gray-900 text-xs font-black px-4 py-1 rounded-full">
+            🔥 最熱銷方案
+          </div>
+          <div class="text-center mb-6">
+            <h3 class="text-xl font-bold mb-2">全屋清潔組</h3>
+            <p class="text-green-200 text-sm mb-4">最多家庭選擇，CP值最高</p>
+            <div class="text-green-300 line-through text-lg">NT$ 2,480</div>
+            <div class="text-4xl font-black text-white">NT$ 1,280</div>
+            <p class="text-yellow-300 text-sm font-semibold mt-1">省下 NT$ 1,200（48% OFF）</p>
+          </div>
+          <ul class="space-y-3 text-sm text-green-100 mb-8">
+            <li class="flex items-center gap-2"><span class="text-yellow-300">✓</span> 植萃全效清潔劑 1000ml × 2</li>
+            <li class="flex items-center gap-2"><span class="text-yellow-300">✓</span> 浴室除垢噴霧 500ml × 1</li>
+            <li class="flex items-center gap-2"><span class="text-yellow-300">✓</span> 廚房油污剋星 500ml × 1</li>
+            <li class="flex items-center gap-2"><span class="text-yellow-300">✓</span> 超細纖維抹布組 × 6</li>
+            <li class="flex items-center gap-2"><span class="text-yellow-300">✓</span> 補充包 × 2</li>
+            <li class="flex items-center gap-2"><span class="text-yellow-300">✓</span> 清潔噴瓶 × 3</li>
+          </ul>
+          <a href="#" class="cta-btn block w-full bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-black text-center py-3 rounded-xl transition-all transform hover:scale-105"
+             data-cta="pricing-recommended">
+            立即搶購 →
+          </a>
+        </div>
+        <!-- 方案三：家庭年組 -->
+        <div class="bg-white rounded-3xl p-8 shadow-sm border border-brand-green/30">
+          <div class="text-center mb-6">
+            <h3 class="text-xl font-bold mb-2">家庭年度補充組</h3>
+            <p class="text-gray-500 text-sm mb-4">用量大的家庭，一次買到夠</p>
+            <div class="text-gray-400 line-through text-lg">NT$ 4,800</div>
+            <div class="text-4xl font-black text-gray-800">NT$ 2,480</div>
+            <p class="text-brand-green text-sm font-semibold mt-1">省下 NT$ 2,320（48% OFF）</p>
+          </div>
+          <ul class="space-y-3 text-sm text-gray-600 mb-8">
+            <li class="flex items-center gap-2"><span class="text-brand-green">✓</span> 全效清潔劑濃縮桶裝 × 1</li>
+            <li class="flex items-center gap-2"><span class="text-brand-green">✓</span> 全系列產品一年份補充包</li>
+            <li class="flex items-center gap-2"><span class="text-brand-green">✓</span> 超細纖維抹布組 × 12</li>
+            <li class="flex items-center gap-2"><span class="text-brand-green">✓</span> 清潔工具組（刷具 × 5）</li>
+            <li class="flex items-center gap-2"><span class="text-brand-green">✓</span> 專屬清潔桶 × 1</li>
+            <li class="flex items-center gap-2"><span class="text-brand-green">✓</span> 優先客服 + 延長保固</li>
+          </ul>
+          <a href="#" class="cta-btn block w-full bg-brand-green hover:bg-brand-dark text-white font-bold text-center py-3 rounded-xl transition-all"
+             data-cta="pricing-premium">
+            選擇此方案
+          </a>
+        </div>
+      </div>
+      <p class="text-center text-gray-400 text-sm mt-8">✅ 免運費　✅ 貨到付款可選　✅ 30 天退換保證　✅ 台灣在地製造</p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       Section 7: FAQ 與零風險保證
+  ════════════════════════════════════════════ -->
+  <section id="faq" class="py-20 bg-white">
+    <div class="container mx-auto px-6">
+      <div class="max-w-4xl mx-auto">
+        <!-- 零風險保證 -->
+        <div class="bg-brand-pale rounded-3xl p-10 mb-16 text-center border-2 border-brand-green/30">
+          <div class="text-6xl mb-4">🛡️</div>
+          <h2 class="text-3xl font-black text-gray-900 mb-4">30 天零風險保證</h2>
+          <p class="text-gray-600 text-lg leading-relaxed max-w-2xl mx-auto mb-6">
+            如果你在 30 天內對淨居家的清潔效果不滿意，<br />
+            <strong class="text-brand-green">無須說明原因，全額退款，不問任何問題。</strong>
+          </p>
+          <p class="text-gray-500 text-sm">我們對產品有絕對信心，所以才敢提供這樣的保證。你承擔零風險，只有讓家煥然一新的機會。</p>
+        </div>
+        <!-- FAQ -->
+        <div class="text-center mb-12">
+          <h2 class="text-4xl font-black text-gray-900">常見問題解答</h2>
+        </div>
+        <div class="space-y-4" id="faq-list">
+          <div class="faq-item border border-gray-200 rounded-2xl overflow-hidden">
+            <button class="faq-btn w-full text-left px-6 py-5 font-semibold flex justify-between items-center hover:bg-gray-50 transition-colors" onclick="toggleFaq(this)">
+              <span>淨居家對寶寶和毛小孩安全嗎？</span>
+              <span class="faq-icon text-brand-green text-xl transition-transform">+</span>
+            </button>
+            <div class="faq-content hidden px-6 pb-5 text-gray-500 text-sm leading-relaxed">
+              完全安全。淨居家通過 SGS 嬰幼兒安全認證，成分不含螢光劑、防腐劑、磷酸鹽等有害物質。植萃配方溫和無毒，清潔後即使有微量殘留也不影響健康，是對寶寶和寵物最友善的選擇。
+            </div>
+          </div>
+          <div class="faq-item border border-gray-200 rounded-2xl overflow-hidden">
+            <button class="faq-btn w-full text-left px-6 py-5 font-semibold flex justify-between items-center hover:bg-gray-50 transition-colors" onclick="toggleFaq(this)">
+              <span>一瓶可以用多久？</span>
+              <span class="faq-icon text-brand-green text-xl transition-transform">+</span>
+            </button>
+            <div class="faq-content hidden px-6 pb-5 text-gray-500 text-sm leading-relaxed">
+              濃縮配方設計，1000ml 原液可稀釋成 5000ml 使用液，一般 3-4 人家庭可使用 3-4 個月以上。若選擇全屋清潔組或年度補充組，更划算耐用。
+            </div>
+          </div>
+          <div class="faq-item border border-gray-200 rounded-2xl overflow-hidden">
+            <button class="faq-btn w-full text-left px-6 py-5 font-semibold flex justify-between items-center hover:bg-gray-50 transition-colors" onclick="toggleFaq(this)">
+              <span>可以用在哪些地方？</span>
+              <span class="faq-icon text-brand-green text-xl transition-transform">+</span>
+            </button>
+            <div class="faq-content hidden px-6 pb-5 text-gray-500 text-sm leading-relaxed">
+              廚房（爐台、抽油煙機、砧板）、浴室（馬桶、磁磚、蓮蓬頭）、地板（木地板、磁磚地板）、玻璃鏡面、家具表面，幾乎全屋都適用。特殊材質如大理石、皮革建議稀釋後測試。
+            </div>
+          </div>
+          <div class="faq-item border border-gray-200 rounded-2xl overflow-hidden">
+            <button class="faq-btn w-full text-left px-6 py-5 font-semibold flex justify-between items-center hover:bg-gray-50 transition-colors" onclick="toggleFaq(this)">
+              <span>下單後多久可以收到貨？</span>
+              <span class="faq-icon text-brand-green text-xl transition-transform">+</span>
+            </button>
+            <div class="faq-content hidden px-6 pb-5 text-gray-500 text-sm leading-relaxed">
+              台灣本島一般 2-3 個工作天到貨，離島及偏遠地區需 3-5 個工作天。訂單金額滿 NT$ 500 即享免運費，所有訂單提供包裹追蹤服務。
+            </div>
+          </div>
+          <div class="faq-item border border-gray-200 rounded-2xl overflow-hidden">
+            <button class="faq-btn w-full text-left px-6 py-5 font-semibold flex justify-between items-center hover:bg-gray-50 transition-colors" onclick="toggleFaq(this)">
+              <span>如果效果不如預期，如何退款？</span>
+              <span class="faq-icon text-brand-green text-xl transition-transform">+</span>
+            </button>
+            <div class="faq-content hidden px-6 pb-5 text-gray-500 text-sm leading-relaxed">
+              收到商品後 30 天內，只要對效果不滿意，傳送訊息給客服即可申請全額退款，無需填寫原因，我們會立即處理退款至原付款帳戶。
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       Section 8: 最後 CTA
+  ════════════════════════════════════════════ -->
+  <section id="final-cta" class="py-24 bg-gradient-to-br from-brand-dark via-brand-green to-brand-light text-white">
+    <div class="container mx-auto px-6 text-center">
+      <div class="max-w-3xl mx-auto">
+        <p class="text-green-200 text-lg mb-4">最後機會</p>
+        <h2 class="text-5xl font-black mb-6 leading-tight">
+          讓你的家，從今天起<br />
+          <span class="text-yellow-300">真正乾淨、真正安心</span>
+        </h2>
+        <p class="text-green-100 text-xl mb-4 leading-relaxed">
+          不再花大把時間掙扎於油污水垢，<br />
+          不再擔心化學清潔劑傷害家人健康。<br />
+          <strong>一組淨居家，還你輕鬆生活。</strong>
+        </p>
+        <!-- 最後倒數 -->
+        <div class="inline-block bg-red-500 text-white font-bold px-6 py-3 rounded-full mb-8 text-lg">
+          ⏰ 限時優惠剩餘：<span id="countdown-timer-3" class="font-mono text-yellow-300">23:59:59</span>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+          <a href="#pricing" class="cta-btn bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-black text-xl px-10 py-5 rounded-full text-center transition-all transform hover:scale-105 shadow-xl"
+             data-cta="final-cta-primary">
+            立即搶購最優惠方案 →
+          </a>
+        </div>
+        <div class="flex flex-wrap justify-center gap-6 text-sm text-green-200">
+          <span>🚚 免運費出貨</span>
+          <span>🛡️ 30 天全額退款</span>
+          <span>✅ SGS 無毒認證</span>
+          <span>🌿 台灣在地製造</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-10 text-center text-sm">
+    <div class="container mx-auto px-6">
+      <p class="text-white font-bold text-lg mb-2">淨居家</p>
+      <p class="mb-4">讓清潔變得輕鬆，讓家更健康安心</p>
+      <div class="flex justify-center gap-6 mb-6">
+        <a href="#" class="hover:text-white transition-colors">隱私權政策</a>
+        <a href="#" class="hover:text-white transition-colors">服務條款</a>
+        <a href="#" class="hover:text-white transition-colors">聯絡我們</a>
+      </div>
+      <p>© 2026 淨居家 All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
