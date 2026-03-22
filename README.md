@@ -43,6 +43,8 @@ npm run build
 
 部署至 Vercel，設定根目錄為本資料夾，靜態輸出即可。
 
+**Live Demo：** https://shop-1-lifestyle.vercel.app
+
 ## 品牌色彩
 
 | 用途 | 色票 |
