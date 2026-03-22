@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>生活好物精選｜讓日常更美好</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              orange:  '#F97316',
+              amber:   '#FB923C',
+              cream:   '#FFF7ED',
+              warm:    '#FED7AA',
+              brown:   '#92400E',
+              text:    '#1C1917',
+            }
+          },
+          fontFamily: {
+            sans: ['"Noto Sans TC"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="font-sans bg-brand-cream text-brand-text antialiased">
+
+  <!-- ================================================
+       1. HERO — 首屏吸引力
+  ================================================ -->
+  <section id="hero" class="relative bg-gradient-to-br from-brand-orange to-brand-amber text-white overflow-hidden">
+    <!-- 背景裝飾 -->
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute top-10 left-10 w-64 h-64 rounded-full bg-white"></div>
+      <div class="absolute bottom-0 right-0 w-96 h-96 rounded-full bg-white"></div>
+    </div>
+
+    <!-- 導覽列 -->
+    <nav class="relative z-10 flex items-center justify-between px-6 py-4 max-w-6xl mx-auto">
+      <div class="text-2xl font-black tracking-tight">🌿 生活好物</div>
+      <div class="hidden md:flex gap-6 text-sm font-medium">
+        <a href="#benefits" class="hover:underline">商品特色</a>
+        <a href="#pricing"  class="hover:underline">立即選購</a>
+        <a href="#faq"      class="hover:underline">常見問題</a>
+      </div>
+      <a href="#pricing" class="bg-white text-brand-orange font-bold px-5 py-2 rounded-full shadow hover:shadow-lg transition cta-btn">
+        限時搶購 →
+      </a>
+    </nav>
+
+    <!-- Hero 主體 -->
+    <div class="relative z-10 max-w-6xl mx-auto px-6 py-20 md:py-32 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <!-- 促銷標籤 -->
+        <span class="inline-block bg-white/20 border border-white/40 text-sm font-semibold px-4 py-1 rounded-full mb-6">
+          🔥 限時優惠 — 今日結單折 200 元
+        </span>
+        <h1 class="text-4xl md:text-6xl font-black leading-tight mb-6">
+          讓每一天的<br />
+          <span class="underline decoration-wavy decoration-white/60">小日子</span><br />
+          都有驚喜
+        </h1>
+        <p class="text-lg md:text-xl text-white/85 mb-8 leading-relaxed">
+          精選百款生活好物，從廚房到書桌、從早晨到深夜，<br class="hidden md:block" />
+          一站購齊讓生活質感全面升級。
+        </p>
+
+        <!-- 倒數計時 -->
+        <div class="flex items-center gap-3 mb-8">
+          <span class="text-sm font-medium text-white/75">優惠剩餘時間：</span>
+          <div id="countdown" class="flex gap-2 text-brand-orange">
+            <div class="bg-white rounded-lg px-3 py-1 text-center">
+              <span id="cd-hours" class="block text-2xl font-black">00</span>
+              <span class="text-xs text-gray-500">時</span>
+            </div>
+            <span class="self-center font-black text-white text-xl">:</span>
+            <div class="bg-white rounded-lg px-3 py-1 text-center">
+              <span id="cd-minutes" class="block text-2xl font-black">00</span>
+              <span class="text-xs text-gray-500">分</span>
+            </div>
+            <span class="self-center font-black text-white text-xl">:</span>
+            <div class="bg-white rounded-lg px-3 py-1 text-center">
+              <span id="cd-seconds" class="block text-2xl font-black">00</span>
+              <span class="text-xs text-gray-500">秒</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#pricing" class="cta-btn bg-white text-brand-orange font-black text-lg px-8 py-4 rounded-full shadow-xl hover:shadow-2xl hover:scale-105 transition text-center">
+            立即搶購好物
+          </a>
+          <a href="#solution" class="border-2 border-white text-white font-bold text-lg px-8 py-4 rounded-full hover:bg-white/10 transition text-center">
+            了解更多 ↓
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero 圖片佔位 -->
+      <div class="hidden md:flex justify-center">
+        <div class="w-80 h-80 bg-white/20 rounded-3xl flex items-center justify-center text-8xl shadow-2xl">
+          🛍️
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       2. 痛點共鳴 — 說出用戶心聲
+  ================================================ -->
+  <section id="pain" class="py-20 bg-stone-50">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <p class="text-brand-orange font-semibold text-sm uppercase tracking-widest mb-3">你也有這些困擾嗎？</p>
+      <h2 class="text-3xl md:text-4xl font-black mb-4 text-brand-text">
+        每次逛街都買不到真正好用的東西？
+      </h2>
+      <p class="text-gray-500 text-lg mb-14">你不是一個人，這是大家都有過的心聲</p>
+
+      <div class="grid md:grid-cols-3 gap-8 text-left">
+        <!-- 痛點 1 -->
+        <div class="bg-white rounded-2xl p-7 shadow-sm border border-red-100">
+          <div class="text-4xl mb-4">😩</div>
+          <h3 class="font-bold text-lg mb-2">買了一堆卻不好用</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">
+            在網路上看評價很高，收到後卻發現做工粗糙、根本不實用，白白花了冤枉錢。
+          </p>
+        </div>
+
+        <!-- 痛點 2 -->
+        <div class="bg-white rounded-2xl p-7 shadow-sm border border-red-100">
+          <div class="text-4xl mb-4">🔍</div>
+          <h3 class="font-bold text-lg mb-2">爬文爬到眼花撩亂</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">
+            每次想買個小東西，就得在各大平台比價、看評論，耗費大量時間卻還是不確定要買哪個。
+          </p>
+        </div>
+
+        <!-- 痛點 3 -->
+        <div class="bg-white rounded-2xl p-7 shadow-sm border border-red-100">
+          <div class="text-4xl mb-4">📦</div>
+          <h3 class="font-bold text-lg mb-2">收到貨與預期落差大</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">
+            照片拍得漂亮，但實物顏色差很多、尺寸不對，退換貨超麻煩，心情整個壞掉。
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-12 bg-brand-orange/10 border border-brand-orange/30 rounded-2xl p-6">
+        <p class="text-brand-brown font-semibold text-lg">
+          💡 如果你有以上任何一個困擾，代表你找對地方了。
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       3. 解決方案 — 我們如何幫你
+  ================================================ -->
+  <section id="solution" class="py-20 bg-brand-cream">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <p class="text-brand-orange font-semibold text-sm uppercase tracking-widest mb-3">我們的解法</p>
+        <h2 class="text-3xl md:text-4xl font-black mb-4">嚴選 × 實測 × 保證好用</h2>
+        <p class="text-gray-500 text-lg max-w-2xl mx-auto">
+          我們的選品團隊親身試用每一件商品，只有通過三關嚴格把關才能上架，
+          讓你買得安心、用得開心。
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="text-center">
+          <div class="w-20 h-20 bg-brand-orange/15 rounded-full flex items-center justify-center text-4xl mx-auto mb-5">🔬</div>
+          <h3 class="font-bold text-xl mb-3">專業實測把關</h3>
+          <p class="text-gray-500 leading-relaxed">每件商品經過 7 天實際使用測試，從材質、功能到耐用度全面評估，不合格絕不上架。</p>
+        </div>
+        <div class="text-center">
+          <div class="w-20 h-20 bg-brand-orange/15 rounded-full flex items-center justify-center text-4xl mx-auto mb-5">⭐</div>
+          <h3 class="font-bold text-xl mb-3">千人好評認證</h3>
+          <p class="text-gray-500 leading-relaxed">每款商品都有真實買家的使用心得與照片，好與壞我們都完整呈現，讓你自己判斷。</p>
+        </div>
+        <div class="text-center">
+          <div class="w-20 h-20 bg-brand-orange/15 rounded-full flex items-center justify-center text-4xl mx-auto mb-5">🔄</div>
+          <h3 class="font-bold text-xl mb-3">30 天無理由退換</h3>
+          <p class="text-gray-500 leading-relaxed">收到不滿意？30 天內免費退換，無需解釋原因。我們用售後服務證明對商品的信心。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       4. 核心利益與功能 — 產品亮點
+  ================================================ -->
+  <section id="benefits" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <p class="text-brand-orange font-semibold text-sm uppercase tracking-widest mb-3">為什麼選我們</p>
+        <h2 class="text-3xl md:text-4xl font-black mb-4">讓生活更好的 6 大理由</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-brand-cream rounded-2xl p-7 hover:shadow-md transition">
+          <div class="text-3xl mb-4">🎯</div>
+          <h3 class="font-bold text-lg mb-2">精準選品，拒絕氾濫</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">每週只上架 10 件精選商品，每一件都是我們認為值得推薦的生活好物。</p>
+        </div>
+        <div class="bg-brand-cream rounded-2xl p-7 hover:shadow-md transition">
+          <div class="text-3xl mb-4">💰</div>
+          <h3 class="font-bold text-lg mb-2">直接採購，省去中間價差</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">與品牌廠商直接合作，去除層層經銷商，讓你用最優惠的價格買到好品質。</p>
+        </div>
+        <div class="bg-brand-cream rounded-2xl p-7 hover:shadow-md transition">
+          <div class="text-3xl mb-4">🚚</div>
+          <h3 class="font-bold text-lg mb-2">下單 48 小時快速出貨</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">現貨即時出貨，不用等待預購期，讓你的生活馬上就能有所改變。</p>
+        </div>
+        <div class="bg-brand-cream rounded-2xl p-7 hover:shadow-md transition">
+          <div class="text-3xl mb-4">🎁</div>
+          <h3 class="font-bold text-lg mb-2">精緻包裝，送禮自用兩相宜</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">每件商品皆附精美禮盒包裝，不論自用還是送人都讓對方感受到滿滿心意。</p>
+        </div>
+        <div class="bg-brand-cream rounded-2xl p-7 hover:shadow-md transition">
+          <div class="text-3xl mb-4">📱</div>
+          <h3 class="font-bold text-lg mb-2">一鍵客服，問題秒解決</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">有任何問題，Line 客服 5 分鐘內回覆，讓購物體驗從頭到尾都順心如意。</p>
+        </div>
+        <div class="bg-brand-cream rounded-2xl p-7 hover:shadow-md transition">
+          <div class="text-3xl mb-4">🌱</div>
+          <h3 class="font-bold text-lg mb-2">環保包材，愛地球不將就</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">全面使用可回收包材，每一次購物都是對環境的一份心意，好物不止於自己。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       5. 信任背書 — 評價與數據
+  ================================================ -->
+  <section id="trust" class="py-20 bg-stone-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <p class="text-brand-orange font-semibold text-sm uppercase tracking-widest mb-3">用戶真實回饋</p>
+        <h2 class="text-3xl md:text-4xl font-black mb-4">超過 12,000 位顧客的選擇</h2>
+      </div>
+
+      <!-- 數據統計 -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16">
+        <div class="text-center bg-white rounded-2xl p-6 shadow-sm">
+          <div class="text-4xl font-black text-brand-orange mb-1">12,000+</div>
+          <div class="text-gray-500 text-sm">滿意顧客</div>
+        </div>
+        <div class="text-center bg-white rounded-2xl p-6 shadow-sm">
+          <div class="text-4xl font-black text-brand-orange mb-1">4.9 ★</div>
+          <div class="text-gray-500 text-sm">平均評分</div>
+        </div>
+        <div class="text-center bg-white rounded-2xl p-6 shadow-sm">
+          <div class="text-4xl font-black text-brand-orange mb-1">98%</div>
+          <div class="text-gray-500 text-sm">回購率</div>
+        </div>
+        <div class="text-center bg-white rounded-2xl p-6 shadow-sm">
+          <div class="text-4xl font-black text-brand-orange mb-1">30天</div>
+          <div class="text-gray-500 text-sm">退換保障</div>
+        </div>
+      </div>
+
+      <!-- 用戶評語 -->
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-7 shadow-sm">
+          <div class="flex text-yellow-400 text-lg mb-3">★★★★★</div>
+          <p class="text-gray-600 text-sm leading-relaxed mb-5">
+            「原本抱著試試看的心態，沒想到品質超乎預期！包裝精緻，東西很實用，已經是第三次回購了！」
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-brand-warm flex items-center justify-center font-bold text-brand-brown">陳</div>
+            <div>
+              <div class="font-semibold text-sm">陳小姐</div>
+              <div class="text-xs text-gray-400">台北市 ｜ 購買 3 次</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-7 shadow-sm">
+          <div class="flex text-yellow-400 text-lg mb-3">★★★★★</div>
+          <p class="text-gray-600 text-sm leading-relaxed mb-5">
+            「客服真的超有耐心，問了一堆問題都認真回答。商品到貨速度很快，完全符合描述，大推！」
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-brand-warm flex items-center justify-center font-bold text-brand-brown">林</div>
+            <div>
+              <div class="font-semibold text-sm">林先生</div>
+              <div class="text-xs text-gray-400">新竹市 ｜ 購買 5 次</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-7 shadow-sm">
+          <div class="flex text-yellow-400 text-lg mb-3">★★★★★</div>
+          <p class="text-gray-600 text-sm leading-relaxed mb-5">
+            「送給媽媽當母親節禮物，她說這是今年收到最實用的禮物！下次還要再來買！」
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-brand-warm flex items-center justify-center font-bold text-brand-brown">王</div>
+            <div>
+              <div class="font-semibold text-sm">王小姐</div>
+              <div class="text-xs text-gray-400">台中市 ｜ 購買 2 次</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       6. 產品方案與價格 — 轉換核心
+  ================================================ -->
+  <section id="pricing" class="py-20 bg-brand-cream">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <p class="text-brand-orange font-semibold text-sm uppercase tracking-widest mb-3">立即選購</p>
+        <h2 class="text-3xl md:text-4xl font-black mb-4">選擇最適合你的方案</h2>
+        <p class="text-gray-500">限時優惠，售完為止</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- 方案 1 -->
+        <div class="bg-white rounded-3xl p-8 shadow-sm border border-gray-100 flex flex-col">
+          <div class="text-sm font-semibold text-gray-400 uppercase mb-2">入門體驗</div>
+          <h3 class="text-2xl font-black mb-1">精選單品組</h3>
+          <p class="text-gray-500 text-sm mb-6">適合想先試試看的你</p>
+          <div class="mb-6">
+            <span class="text-4xl font-black text-brand-text">$499</span>
+            <span class="text-gray-400 text-sm ml-1">/ 組</span>
+            <div class="text-xs text-gray-400 line-through mt-1">原價 $699</div>
+          </div>
+          <ul class="space-y-3 mb-8 flex-1">
+            <li class="flex items-start gap-2 text-sm text-gray-600"><span class="text-green-500 mt-0.5">✓</span>精選生活好物 1 件</li>
+            <li class="flex items-start gap-2 text-sm text-gray-600"><span class="text-green-500 mt-0.5">✓</span>精美禮盒包裝</li>
+            <li class="flex items-start gap-2 text-sm text-gray-600"><span class="text-green-500 mt-0.5">✓</span>30 天退換保障</li>
+            <li class="flex items-start gap-2 text-sm text-gray-400"><span class="mt-0.5">✕</span>會員積點回饋</li>
+          </ul>
+          <a href="#" class="cta-btn block text-center border-2 border-brand-orange text-brand-orange font-bold py-3 rounded-full hover:bg-brand-orange hover:text-white transition">
+            選擇此方案
+          </a>
+        </div>
+
+        <!-- 方案 2（推薦） -->
+        <div class="bg-brand-orange rounded-3xl p-8 shadow-xl flex flex-col relative">
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-yellow-400 text-brand-brown text-xs font-black px-4 py-1 rounded-full">🔥 最多人選</div>
+          <div class="text-sm font-semibold text-orange-200 uppercase mb-2">人氣首選</div>
+          <h3 class="text-2xl font-black text-white mb-1">生活質感三件組</h3>
+          <p class="text-orange-100 text-sm mb-6">最超值的入門首選</p>
+          <div class="mb-6">
+            <span class="text-4xl font-black text-white">$1,199</span>
+            <span class="text-orange-200 text-sm ml-1">/ 組</span>
+            <div class="text-xs text-orange-200 line-through mt-1">原價 $1,799</div>
+          </div>
+          <ul class="space-y-3 mb-8 flex-1">
+            <li class="flex items-start gap-2 text-sm text-white"><span class="text-yellow-300 mt-0.5">✓</span>精選生活好物 3 件</li>
+            <li class="flex items-start gap-2 text-sm text-white"><span class="text-yellow-300 mt-0.5">✓</span>精美禮盒包裝</li>
+            <li class="flex items-start gap-2 text-sm text-white"><span class="text-yellow-300 mt-0.5">✓</span>30 天退換保障</li>
+            <li class="flex items-start gap-2 text-sm text-white"><span class="text-yellow-300 mt-0.5">✓</span>會員積點回饋 5%</li>
+          </ul>
+          <a href="#" class="cta-btn block text-center bg-white text-brand-orange font-black py-3 rounded-full hover:shadow-lg hover:scale-105 transition">
+            立即搶購 →
+          </a>
+        </div>
+
+        <!-- 方案 3 -->
+        <div class="bg-white rounded-3xl p-8 shadow-sm border border-gray-100 flex flex-col">
+          <div class="text-sm font-semibold text-gray-400 uppercase mb-2">超值囤貨</div>
+          <h3 class="text-2xl font-black mb-1">質感生活豪華組</h3>
+          <p class="text-gray-500 text-sm mb-6">送自己或送禮都完美</p>
+          <div class="mb-6">
+            <span class="text-4xl font-black text-brand-text">$1,999</span>
+            <span class="text-gray-400 text-sm ml-1">/ 組</span>
+            <div class="text-xs text-gray-400 line-through mt-1">原價 $3,099</div>
+          </div>
+          <ul class="space-y-3 mb-8 flex-1">
+            <li class="flex items-start gap-2 text-sm text-gray-600"><span class="text-green-500 mt-0.5">✓</span>精選生活好物 6 件</li>
+            <li class="flex items-start gap-2 text-sm text-gray-600"><span class="text-green-500 mt-0.5">✓</span>頂級禮盒＋客製卡片</li>
+            <li class="flex items-start gap-2 text-sm text-gray-600"><span class="text-green-500 mt-0.5">✓</span>60 天退換保障</li>
+            <li class="flex items-start gap-2 text-sm text-gray-600"><span class="text-green-500 mt-0.5">✓</span>會員積點回饋 10%</li>
+          </ul>
+          <a href="#" class="cta-btn block text-center border-2 border-brand-orange text-brand-orange font-bold py-3 rounded-full hover:bg-brand-orange hover:text-white transition">
+            選擇此方案
+          </a>
+        </div>
+      </div>
+
+      <p class="text-center text-gray-400 text-sm mt-8">💳 支援信用卡、ATM 轉帳、Line Pay、街口支付</p>
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       7. FAQ 與零風險保證
+  ================================================ -->
+  <section id="faq" class="py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <p class="text-brand-orange font-semibold text-sm uppercase tracking-widest mb-3">常見問題</p>
+        <h2 class="text-3xl md:text-4xl font-black mb-4">你可能想知道的事</h2>
+      </div>
+
+      <!-- FAQ 列表 -->
+      <div class="space-y-4 mb-16">
+        <details class="bg-brand-cream rounded-2xl p-6 group">
+          <summary class="font-bold cursor-pointer flex justify-between items-center">
+            <span>商品都有品質保證嗎？</span>
+            <span class="text-brand-orange group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="mt-4 text-gray-500 leading-relaxed text-sm">
+            是的！我們所有商品都經過選品團隊 7 天實測把關，並享有 30 天（豪華組 60 天）免費退換保障。收到商品若有任何品質疑慮，一律免費處理。
+          </p>
+        </details>
+
+        <details class="bg-brand-cream rounded-2xl p-6 group">
+          <summary class="font-bold cursor-pointer flex justify-between items-center">
+            <span>多久可以收到商品？</span>
+            <span class="text-brand-orange group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="mt-4 text-gray-500 leading-relaxed text-sm">
+            下單後 48 小時內出貨，台灣本島通常 1–3 個工作天送達。偏遠地區及離島另計，出貨後會發送追蹤連結至您的 Email。
+          </p>
+        </details>
+
+        <details class="bg-brand-cream rounded-2xl p-6 group">
+          <summary class="font-bold cursor-pointer flex justify-between items-center">
+            <span>可以指定禮盒裡的商品嗎？</span>
+            <span class="text-brand-orange group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="mt-4 text-gray-500 leading-relaxed text-sm">
+            入門體驗與人氣首選方案為固定搭配，豪華組可在備註欄說明偏好類型（廚房／書桌／居家裝飾），我們的選品師會優先幫您搭配。
+          </p>
+        </details>
+
+        <details class="bg-brand-cream rounded-2xl p-6 group">
+          <summary class="font-bold cursor-pointer flex justify-between items-center">
+            <span>如何聯繫客服？</span>
+            <span class="text-brand-orange group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="mt-4 text-gray-500 leading-relaxed text-sm">
+            加入官方 Line 帳號（@lifegoodshop），客服時間為週一至週六 09:00–21:00，一般問題 5 分鐘內回覆，假日亦有值班人員。
+          </p>
+        </details>
+
+        <details class="bg-brand-cream rounded-2xl p-6 group">
+          <summary class="font-bold cursor-pointer flex justify-between items-center">
+            <span>這次優惠截止日期是？</span>
+            <span class="text-brand-orange group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="mt-4 text-gray-500 leading-relaxed text-sm">
+            本次限時優惠於庫存售完或活動結束時停止，以實際頁面顯示倒數為準。建議盡早下單以免向隅。
+          </p>
+        </details>
+      </div>
+
+      <!-- 零風險保證 -->
+      <div class="bg-gradient-to-br from-brand-orange to-brand-amber text-white rounded-3xl p-10 text-center shadow-xl">
+        <div class="text-6xl mb-5">🛡️</div>
+        <h3 class="text-2xl font-black mb-3">零風險購買保證</h3>
+        <p class="text-orange-100 leading-relaxed mb-6">
+          我們對自己的商品有絕對信心。<br />
+          收到後 <strong class="text-white">30 天內</strong>，任何原因不滿意，<br />
+          <strong class="text-white">全額退款，無需說明理由。</strong>
+        </p>
+        <div class="flex flex-wrap justify-center gap-4 text-sm">
+          <span class="bg-white/20 px-4 py-2 rounded-full">✓ 無需退貨</span>
+          <span class="bg-white/20 px-4 py-2 rounded-full">✓ 全額退款</span>
+          <span class="bg-white/20 px-4 py-2 rounded-full">✓ 不問原因</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       8. 最後 CTA — 最終行動召喚
+  ================================================ -->
+  <section id="final-cta" class="py-24 bg-brand-text text-white text-center">
+    <div class="max-w-3xl mx-auto px-6">
+      <div class="text-5xl mb-6">✨</div>
+      <h2 class="text-3xl md:text-5xl font-black mb-6 leading-tight">
+        現在就讓生活<br />
+        多一點質感
+      </h2>
+      <p class="text-gray-400 text-lg mb-4">
+        超過 12,000 人已經改變了他們的日常，你也可以。
+      </p>
+
+      <!-- 倒數再次提醒 -->
+      <p class="text-brand-orange font-semibold mb-8">⏰ 限時優惠即將結束，把握最後機會</p>
+
+      <a href="#pricing" class="cta-btn inline-block bg-brand-orange text-white font-black text-xl px-12 py-5 rounded-full shadow-2xl hover:shadow-brand-orange/40 hover:scale-105 transition mb-6">
+        立即搶購生活好物 →
+      </a>
+
+      <p class="text-gray-500 text-sm">30 天退款保障 ｜ 48 小時出貨 ｜ Line 客服快速回覆</p>
+
+      <div class="mt-12 border-t border-white/10 pt-8 flex flex-col md:flex-row justify-center gap-4 text-xs text-gray-500">
+        <span>© 2026 生活好物精選</span>
+        <span class="hidden md:inline">·</span>
+        <a href="#" class="hover:text-white transition">隱私權政策</a>
+        <span class="hidden md:inline">·</span>
+        <a href="#" class="hover:text-white transition">服務條款</a>
+        <span class="hidden md:inline">·</span>
+        <a href="#" class="hover:text-white transition">聯絡我們</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

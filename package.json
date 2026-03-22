@@ -1,0 +1,18 @@
+{
+  "name": "shop-1-lifestyle",
+  "version": "1.0.0",
+  "description": "一頁式銷售頁 — 熱門小物／生活用品",
+  "private": true,
+  "scripts": {
+    "dev": "npx live-server --port=3001 --open=index.html",
+    "build": "echo '靜態頁面無需建置，直接部署 dist/ 目錄' && npm run copy",
+    "copy": "npx copyfiles -u 0 index.html assets/**/* dist/",
+    "preview": "npx live-server dist --port=3002"
+  },
+  "devDependencies": {
+    "copyfiles": "^2.4.1",
+    "live-server": "^1.2.2"
+  },
+  "keywords": ["landing-page", "lifestyle", "one-page-shop"],
+  "license": "UNLICENSED"
+}

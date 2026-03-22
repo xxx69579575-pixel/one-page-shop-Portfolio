@@ -1,0 +1,166 @@
+/* ================================================
+   生活好物精選 — 品牌樣式
+   主題：溫暖橙 / 米白，現代簡潔風
+   ================================================ */
+
+/* ── CSS 自訂屬性（品牌色彩） ── */
+:root {
+  /* 主色 */
+  --color-primary:        #F97316;   /* 橙色 — 主要行動按鈕、強調色 */
+  --color-primary-hover:  #EA6C0A;
+  --color-primary-light:  #FED7AA;   /* 淺橙 — hover 背景、標籤底色 */
+  --color-primary-bg:     #FFF7ED;   /* 米白 — 頁面底色 */
+
+  /* 輔色 */
+  --color-accent-amber:   #FB923C;   /* 漸層副色 */
+  --color-accent-brown:   #92400E;   /* 深棕 — 深色文字 */
+
+  /* 中性色 */
+  --color-text-primary:   #1C1917;   /* 主要文字 */
+  --color-text-secondary: #78716C;   /* 次要文字 */
+  --color-text-muted:     #A8A29E;   /* 弱化文字 */
+  --color-surface:        #FFFFFF;   /* 卡片底色 */
+  --color-border:         #E7E5E4;   /* 邊框 */
+
+  /* 字型 */
+  --font-sans: "Noto Sans TC", system-ui, sans-serif;
+
+  /* 圓角 */
+  --radius-sm:  0.5rem;    /* 8px */
+  --radius-md:  1rem;      /* 16px */
+  --radius-lg:  1.5rem;    /* 24px */
+  --radius-xl:  2rem;      /* 32px */
+  --radius-full: 9999px;
+
+  /* 間距基礎單位 */
+  --space-unit: 0.25rem;   /* 4px */
+
+  /* 陰影 */
+  --shadow-sm:  0 1px 3px rgba(0,0,0,.08);
+  --shadow-md:  0 4px 16px rgba(0,0,0,.10);
+  --shadow-lg:  0 8px 32px rgba(0,0,0,.12);
+  --shadow-brand: 0 8px 32px rgba(249,115,22,.30);
+
+  /* 過渡 */
+  --transition: 200ms ease;
+}
+
+/* ── 重置 / 基底 ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-primary-bg);
+  color: var(--color-text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── 連結 ── */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ── 圖片 ── */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ── 自訂捲動條 ── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-primary-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary-light);
+  border-radius: var(--radius-full);
+}
+
+/* ── CTA 按鈕全域強調 ── */
+.cta-btn {
+  cursor: pointer;
+  display: inline-block;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.cta-btn:active {
+  transform: scale(0.97);
+}
+
+/* ── 脈動動畫（用於主要 CTA） ── */
+@keyframes pulse-ring {
+  0%   { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.5); }
+  70%  { box-shadow: 0 0 0 12px rgba(249, 115, 22, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0); }
+}
+
+.cta-pulse {
+  animation: pulse-ring 2s ease-out infinite;
+}
+
+/* ── FAQ details/summary 樣式 ── */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* ── 倒數計時 ── */
+#countdown .digit-block {
+  min-width: 3rem;
+  text-align: center;
+  background: #fff;
+  border-radius: var(--radius-sm);
+  padding: 0.25rem 0.75rem;
+}
+
+/* ── 評分星星 ── */
+.stars {
+  color: #FBBF24;
+  letter-spacing: 2px;
+}
+
+/* ── 漸入動畫（搭配 IntersectionObserver） ── */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.fade-in-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── 版塊通用間距補充 ── */
+section {
+  width: 100%;
+}
+
+/* ── 響應式文字縮放 ── */
+@media (max-width: 640px) {
+  h1 { font-size: 2rem !important; }
+  h2 { font-size: 1.75rem !important; }
+}
+
+/* ── 導覽列固定（選用） ── */
+.nav-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(249, 115, 22, 0.95);
+  backdrop-filter: blur(8px);
+}
