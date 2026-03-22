@@ -1,0 +1,13 @@
+{
+  "name": "shop-2-beauty",
+  "version": "1.0.0",
+  "description": "煥顏美研所 — 美妝保養與保健食品一頁式銷售頁",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve . --listen 3002 --no-clipboard",
+    "build": "echo 'Static site — no build step required. Deploy the project root directly.' && exit 0",
+    "preview": "npx serve . --listen 4002"
+  },
+  "keywords": ["landing-page", "beauty", "skincare", "taiwan"],
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>煥顏美研所｜頂級美妝保養與保健食品</title>
+  <meta name="description" content="結合皮膚科學與天然萃取，讓您的美麗從肌膚底層綻放。限時優惠，立即體驗煥然一新的自己。" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            rose:    { DEFAULT: '#C9748A', light: '#F2D0D8', dark: '#A3566B' },
+            gold:    { DEFAULT: '#C9A96E', light: '#F0E4C8', dark: '#A07840' },
+            cream:   '#FAF6F1',
+            charcoal:'#3A3330',
+          },
+          fontFamily: {
+            sans: ['"Noto Sans TC"', 'sans-serif'],
+            serif: ['"Noto Serif TC"', 'serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="font-sans text-charcoal bg-cream">
+
+  <!-- ============================================================
+       1. HERO — 第一眼驚艷，立即傳遞核心價值主張
+  ============================================================ -->
+  <section id="hero" class="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-rose-light via-cream to-gold-light overflow-hidden">
+    <!-- 裝飾圓圈 -->
+    <div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-rose opacity-10"></div>
+    <div class="absolute -bottom-20 -right-20 w-80 h-80 rounded-full bg-gold opacity-10"></div>
+
+    <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+      <!-- 品牌標語 -->
+      <p class="text-sm font-medium tracking-[0.3em] text-rose uppercase mb-4">煥顏美研所</p>
+
+      <!-- 主標題 -->
+      <h1 class="font-serif text-4xl md:text-6xl font-bold text-charcoal leading-tight mb-6">
+        讓肌膚說出<br />
+        <span class="text-rose">你最美的故事</span>
+      </h1>
+
+      <!-- 副標題 -->
+      <p class="text-lg md:text-xl text-charcoal/70 max-w-2xl mx-auto mb-8">
+        融合皮膚科學研究與珍稀天然萃取，從最深層的肌底喚醒光澤彈力，<br class="hidden md:block" />讓每一天的你，都是最好的自己。
+      </p>
+
+      <!-- 倒數計時 -->
+      <div class="flex justify-center gap-6 mb-10">
+        <div class="text-center">
+          <span id="countdown-hours" class="block text-3xl font-bold text-rose">00</span>
+          <span class="text-xs text-charcoal/50 tracking-wider">小時</span>
+        </div>
+        <span class="text-2xl font-bold text-rose self-start mt-1">:</span>
+        <div class="text-center">
+          <span id="countdown-minutes" class="block text-3xl font-bold text-rose">00</span>
+          <span class="text-xs text-charcoal/50 tracking-wider">分鐘</span>
+        </div>
+        <span class="text-2xl font-bold text-rose self-start mt-1">:</span>
+        <div class="text-center">
+          <span id="countdown-seconds" class="block text-3xl font-bold text-rose">00</span>
+          <span class="text-xs text-charcoal/50 tracking-wider">秒</span>
+        </div>
+      </div>
+      <p class="text-xs text-charcoal/40 -mt-6 mb-8">限時優惠倒數中，錯過等明年</p>
+
+      <!-- CTA 按鈕 -->
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#pricing" class="cta-btn inline-block bg-rose text-white font-semibold px-10 py-4 rounded-full shadow-lg hover:bg-rose-dark transition-all duration-300 hover:-translate-y-0.5">
+          立即搶購優惠組合
+        </a>
+        <a href="#solution" class="inline-block border-2 border-rose text-rose font-semibold px-10 py-4 rounded-full hover:bg-rose hover:text-white transition-all duration-300">
+          了解更多
+        </a>
+      </div>
+
+      <!-- 社會證明小字 -->
+      <p class="mt-6 text-sm text-charcoal/50">⭐ 已超過 <strong class="text-charcoal/70">12,000+</strong> 位女性親身體驗，好評率 98.6%</p>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       2. 痛點共鳴 — 讓讀者感受「你真的懂我」
+  ============================================================ -->
+  <section id="pain-points" class="py-20 bg-white">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <p class="text-sm font-medium tracking-[0.3em] text-gold uppercase mb-3">妳是否也有這些困擾？</p>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-charcoal">每天照鏡子，卻越看越心碎</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- 痛點 1 -->
+        <div class="text-center p-8 rounded-2xl bg-rose-light/30 border border-rose/10">
+          <div class="text-4xl mb-4">😩</div>
+          <h3 class="font-semibold text-lg text-charcoal mb-3">保養品換了一罐又一罐</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed">花了大把鈔票，臉上的暗沉、乾燥、細紋卻依然頑固，每次看到帳單都懷疑人生。</p>
+        </div>
+
+        <!-- 痛點 2 -->
+        <div class="text-center p-8 rounded-2xl bg-rose-light/30 border border-rose/10">
+          <div class="text-4xl mb-4">😔</div>
+          <h3 class="font-semibold text-lg text-charcoal mb-3">素顏不敢出門見人</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed">需要靠厚厚的粉底遮掩毛孔和色斑，一旦卸妝整個人像老了十歲，自信心跌到谷底。</p>
+        </div>
+
+        <!-- 痛點 3 -->
+        <div class="text-center p-8 rounded-2xl bg-rose-light/30 border border-rose/10">
+          <div class="text-4xl mb-4">😤</div>
+          <h3 class="font-semibold text-lg text-charcoal mb-3">健康食品吃了沒感覺</h3>
+          <p class="text-charcoal/60 text-sm leading-relaxed">試過各種膠原蛋白、維他命，卻總覺得在燒錢，身體沒變好，皮膚也沒改善。</p>
+        </div>
+      </div>
+
+      <div class="text-center mt-12">
+        <p class="text-charcoal/50 italic">「如果妳點頭了，代表妳需要的不只是另一瓶保養品——妳需要的是一套真正有效的系統。」</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       3. 解決方案 — 介紹品牌如何解決這些問題
+  ============================================================ -->
+  <section id="solution" class="py-20 bg-gradient-to-br from-cream to-rose-light/20">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <!-- 圖片佔位 -->
+        <div class="relative">
+          <div class="w-full aspect-square rounded-3xl bg-gradient-to-br from-rose/20 to-gold/20 flex items-center justify-center">
+            <span class="text-8xl">🌸</span>
+          </div>
+          <div class="absolute -bottom-4 -right-4 bg-white rounded-2xl shadow-xl p-4 text-center">
+            <p class="text-2xl font-bold text-rose">28天</p>
+            <p class="text-xs text-charcoal/60">可見肌膚改善</p>
+          </div>
+        </div>
+
+        <!-- 文字 -->
+        <div>
+          <p class="text-sm font-medium tracking-[0.3em] text-gold uppercase mb-4">煥顏科學配方</p>
+          <h2 class="font-serif text-3xl md:text-4xl font-bold text-charcoal mb-6">
+            由內而外的<br />全方位美肌解決方案
+          </h2>
+          <p class="text-charcoal/70 leading-relaxed mb-6">
+            我們不相信單一產品能解決所有問題。煥顏美研所結合<strong>外用保養系列</strong>與<strong>內服保健配方</strong>，雙管齊下，從細胞修復到肌表防護，建立完整的美麗防線。
+          </p>
+
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <span class="text-rose font-bold text-lg mt-0.5">✓</span>
+              <div>
+                <strong class="text-charcoal">皮膚科醫師共同研發</strong>
+                <p class="text-charcoal/60 text-sm">配方經皮膚科認證，安全有效不刺激。</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-rose font-bold text-lg mt-0.5">✓</span>
+              <div>
+                <strong class="text-charcoal">珍稀天然萃取成分</strong>
+                <p class="text-charcoal/60 text-sm">玫瑰果油、日本酒粕精華、植物膠原蛋白，天然不含有害化學物。</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-rose font-bold text-lg mt-0.5">✓</span>
+              <div>
+                <strong class="text-charcoal">個人化美肌計劃</strong>
+                <p class="text-charcoal/60 text-sm">購買後提供專屬膚質評估，量身打造最適合你的保養順序。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       4. 核心利益與功能 — 具體展示產品特點與效益
+  ============================================================ -->
+  <section id="features" class="py-20 bg-white">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <p class="text-sm font-medium tracking-[0.3em] text-gold uppercase mb-3">產品核心優勢</p>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-charcoal">為什麼煥顏美研所與眾不同？</h2>
+        <p class="text-charcoal/60 mt-4 max-w-2xl mx-auto">每一個配方背後，都是數年的科學研究與真實用戶回饋的結晶。</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="feature-card p-6 rounded-2xl border border-gold/20 hover:border-gold/50 transition-colors">
+          <div class="text-3xl mb-4">💧</div>
+          <h3 class="font-semibold text-charcoal mb-2">深層補水鎖水</h3>
+          <p class="text-sm text-charcoal/60">玻尿酸三重複合體，24小時持續補水，乾燥脫皮不再困擾。</p>
+        </div>
+
+        <div class="feature-card p-6 rounded-2xl border border-gold/20 hover:border-gold/50 transition-colors">
+          <div class="text-3xl mb-4">✨</div>
+          <h3 class="font-semibold text-charcoal mb-2">提亮均勻膚色</h3>
+          <p class="text-sm text-charcoal/60">維他命C衍生物搭配傳明酸，淡化暗沉色斑，打造透明感光澤肌。</p>
+        </div>
+
+        <div class="feature-card p-6 rounded-2xl border border-gold/20 hover:border-gold/50 transition-colors">
+          <div class="text-3xl mb-4">🌿</div>
+          <h3 class="font-semibold text-charcoal mb-2">修護細紋抗老</h3>
+          <p class="text-sm text-charcoal/60">A醇緩釋技術搭配胜肽複合物，促進膠原蛋白新生，撫平細紋。</p>
+        </div>
+
+        <div class="feature-card p-6 rounded-2xl border border-gold/20 hover:border-gold/50 transition-colors">
+          <div class="text-3xl mb-4">💊</div>
+          <h3 class="font-semibold text-charcoal mb-2">由內補充營養</h3>
+          <p class="text-sm text-charcoal/60">美肌保健品含有機膠原蛋白、Q10、蝦紅素，由內而外補充美肌養分。</p>
+        </div>
+      </div>
+
+      <!-- 數據佐證 -->
+      <div class="mt-14 grid grid-cols-3 gap-8 text-center bg-gradient-to-r from-rose-light/30 via-cream to-gold-light/30 rounded-3xl p-10">
+        <div>
+          <p class="font-serif text-4xl font-bold text-rose mb-2">98.6%</p>
+          <p class="text-sm text-charcoal/60">用戶滿意度</p>
+        </div>
+        <div>
+          <p class="font-serif text-4xl font-bold text-rose mb-2">28天</p>
+          <p class="text-sm text-charcoal/60">平均見效時間</p>
+        </div>
+        <div>
+          <p class="font-serif text-4xl font-bold text-rose mb-2">12,000+</p>
+          <p class="text-sm text-charcoal/60">累積滿意顧客</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       5. 信任背書 — 建立信任感，降低購買疑慮
+  ============================================================ -->
+  <section id="trust" class="py-20 bg-cream">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <p class="text-sm font-medium tracking-[0.3em] text-gold uppercase mb-3">真實評價</p>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-charcoal">12,000 位女性的親身見證</h2>
+      </div>
+
+      <!-- 用戶評價卡片 -->
+      <div class="grid md:grid-cols-3 gap-6 mb-14">
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-rose/10">
+          <div class="flex items-center gap-1 text-gold mb-3">★★★★★</div>
+          <p class="text-charcoal/70 text-sm leading-relaxed mb-4">「用了三個月，暗沉改善超明顯！同事以為我去做了醫美，真的不敢相信保養品可以差這麼多。」</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-rose-light flex items-center justify-center text-rose font-bold">林</div>
+            <div>
+              <p class="font-semibold text-charcoal text-sm">林小姐</p>
+              <p class="text-charcoal/40 text-xs">台北，34歲</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-rose/10">
+          <div class="flex items-center gap-1 text-gold mb-3">★★★★★</div>
+          <p class="text-charcoal/70 text-sm leading-relaxed mb-4">「我是敏感肌，試過很多都過敏，這款完全沒問題！連精華液都超溫和，皮膚科醫師也說看得出改善。」</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-gold-light flex items-center justify-center text-gold-dark font-bold">陳</div>
+            <div>
+              <p class="font-semibold text-charcoal text-sm">陳小姐</p>
+              <p class="text-charcoal/40 text-xs">台中，28歲</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-rose/10">
+          <div class="flex items-center gap-1 text-gold mb-3">★★★★★</div>
+          <p class="text-charcoal/70 text-sm leading-relaxed mb-4">「保健品真的有感，吃了一個月氣色好很多，同事說我看起來比之前年輕，我媽說我臉上有光！」</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-rose-light flex items-center justify-center text-rose font-bold">王</div>
+            <div>
+              <p class="font-semibold text-charcoal text-sm">王小姐</p>
+              <p class="text-charcoal/40 text-xs">高雄，41歲</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 皮膚科醫師推薦 -->
+      <div class="bg-gradient-to-r from-rose-light/20 to-gold-light/20 rounded-3xl p-8 mb-12 border border-rose/10">
+        <div class="flex flex-col md:flex-row items-start gap-6">
+          <div class="w-16 h-16 rounded-full bg-rose-light flex items-center justify-center flex-shrink-0 text-3xl">👩‍⚕️</div>
+          <div>
+            <p class="text-charcoal/70 leading-relaxed mb-4 italic text-sm md:text-base">「作為皮膚科醫師，我研究過市面上大多數的保養品配方。煥顏美研所的玻尿酸三重複合體搭配 A 醇緩釋技術，在臨床層面令我印象深刻——這是我見過最接近醫療級效果的日常保養品。對於有肌膚困擾卻不想進行侵入性療程的患者，我會推薦她們試用。」</p>
+            <p class="font-semibold text-charcoal">張雅婷 醫師</p>
+            <p class="text-sm text-charcoal/50">台灣皮膚科醫學會會員｜皮膚科診所院長</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Before / After 對比 -->
+      <div class="mb-14">
+        <p class="text-center text-sm font-medium tracking-[0.3em] text-gold uppercase mb-8">真實蛻變對比</p>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="rounded-2xl overflow-hidden border border-rose/10 shadow-sm">
+            <div class="grid grid-cols-2">
+              <div class="bg-charcoal/10 aspect-square flex flex-col items-center justify-center gap-2 p-4">
+                <span class="text-4xl">😔</span>
+                <span class="text-xs font-bold text-charcoal/40 tracking-wider">BEFORE</span>
+              </div>
+              <div class="bg-rose-light/40 aspect-square flex flex-col items-center justify-center gap-2 p-4">
+                <span class="text-4xl">😍</span>
+                <span class="text-xs font-bold text-rose tracking-wider">AFTER</span>
+              </div>
+            </div>
+            <div class="p-4 bg-white">
+              <p class="font-semibold text-charcoal text-sm">暗沉 → 透亮光澤</p>
+              <p class="text-xs text-charcoal/50 mt-1">使用 28 天後，劉小姐，29歲</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl overflow-hidden border border-rose/10 shadow-sm">
+            <div class="grid grid-cols-2">
+              <div class="bg-charcoal/10 aspect-square flex flex-col items-center justify-center gap-2 p-4">
+                <span class="text-4xl">😩</span>
+                <span class="text-xs font-bold text-charcoal/40 tracking-wider">BEFORE</span>
+              </div>
+              <div class="bg-rose-light/40 aspect-square flex flex-col items-center justify-center gap-2 p-4">
+                <span class="text-4xl">🌟</span>
+                <span class="text-xs font-bold text-rose tracking-wider">AFTER</span>
+              </div>
+            </div>
+            <div class="p-4 bg-white">
+              <p class="font-semibold text-charcoal text-sm">乾燥細紋 → 飽水彈潤</p>
+              <p class="text-xs text-charcoal/50 mt-1">使用 21 天後，蔡小姐，36歲</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl overflow-hidden border border-rose/10 shadow-sm">
+            <div class="grid grid-cols-2">
+              <div class="bg-charcoal/10 aspect-square flex flex-col items-center justify-center gap-2 p-4">
+                <span class="text-4xl">😟</span>
+                <span class="text-xs font-bold text-charcoal/40 tracking-wider">BEFORE</span>
+              </div>
+              <div class="bg-rose-light/40 aspect-square flex flex-col items-center justify-center gap-2 p-4">
+                <span class="text-4xl">✨</span>
+                <span class="text-xs font-bold text-rose tracking-wider">AFTER</span>
+              </div>
+            </div>
+            <div class="p-4 bg-white">
+              <p class="font-semibold text-charcoal text-sm">色斑暗沉 → 均勻膚色</p>
+              <p class="text-xs text-charcoal/50 mt-1">使用 35 天後，許小姐，43歲</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 媒體背書 -->
+      <div class="text-center">
+        <p class="text-sm text-charcoal/40 mb-6">媒體報導與認證</p>
+        <div class="flex flex-wrap justify-center gap-8 items-center opacity-40">
+          <span class="text-charcoal font-bold text-lg">VOGUE Taiwan</span>
+          <span class="text-charcoal font-bold text-lg">美麗佳人</span>
+          <span class="text-charcoal font-bold text-lg">女人我最大</span>
+          <span class="text-charcoal font-bold text-lg">皮膚科醫師推薦</span>
+          <span class="text-charcoal font-bold text-lg">SGS 認證</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       6. 產品方案與價格 — 清楚展示購買選項
+  ============================================================ -->
+  <section id="pricing" class="py-20 bg-white">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <p class="text-sm font-medium tracking-[0.3em] text-gold uppercase mb-3">限時優惠方案</p>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-charcoal">選擇最適合妳的美肌計劃</h2>
+        <p class="text-charcoal/60 mt-4">優惠倒數中，售完恢復原價</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- 方案 1 -->
+        <div class="border-2 border-gold/20 rounded-2xl p-8 hover:border-gold/50 transition-all">
+          <p class="text-sm text-charcoal/50 mb-2">入門體驗</p>
+          <h3 class="font-serif text-2xl font-bold text-charcoal mb-1">嫩膚啟程組</h3>
+          <div class="my-4">
+            <span class="text-3xl font-bold text-charcoal">NT$1,280</span>
+            <span class="text-charcoal/40 line-through ml-2 text-sm">NT$1,980</span>
+          </div>
+          <p class="text-xs text-rose font-medium mb-6">省 NT$700｜35% OFF</p>
+          <ul class="space-y-3 mb-8">
+            <li class="text-sm text-charcoal/70 flex items-start gap-2"><span class="text-rose">✓</span>煥顏精華水 100ml x1</li>
+            <li class="text-sm text-charcoal/70 flex items-start gap-2"><span class="text-rose">✓</span>玫瑰保濕乳霜 50ml x1</li>
+            <li class="text-sm text-charcoal/70 flex items-start gap-2"><span class="text-rose">✓</span>膚質評估表 x1</li>
+            <li class="text-sm text-charcoal/40 flex items-start gap-2"><span>✗</span>美肌保健品</li>
+          </ul>
+          <a href="#" class="cta-btn block text-center border-2 border-rose text-rose font-semibold py-3 rounded-full hover:bg-rose hover:text-white transition-all">
+            選擇此方案
+          </a>
+        </div>
+
+        <!-- 方案 2（推薦） -->
+        <div class="border-2 border-rose rounded-2xl p-8 relative shadow-xl scale-105">
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-rose text-white text-xs font-bold px-4 py-1 rounded-full">最多人選擇</div>
+          <p class="text-sm text-rose mb-2">熱銷首選</p>
+          <h3 class="font-serif text-2xl font-bold text-charcoal mb-1">光澤煥顏組</h3>
+          <div class="my-4">
+            <span class="text-3xl font-bold text-charcoal">NT$2,580</span>
+            <span class="text-charcoal/40 line-through ml-2 text-sm">NT$4,200</span>
+          </div>
+          <p class="text-xs text-rose font-medium mb-6">省 NT$1,620｜38% OFF</p>
+          <ul class="space-y-3 mb-8">
+            <li class="text-sm text-charcoal/70 flex items-start gap-2"><span class="text-rose">✓</span>煥顏精華水 100ml x2</li>
+            <li class="text-sm text-charcoal/70 flex items-start gap-2"><span class="text-rose">✓</span>玫瑰保濕乳霜 50ml x2</li>
+            <li class="text-sm text-charcoal/70 flex items-start gap-2"><span class="text-rose">✓</span>美肌膠原蛋白飲 30包</li>
+            <li class="text-sm text-charcoal/70 flex items-start gap-2"><span class="text-rose">✓</span>膚質評估 + 專屬保養建議</li>
+          </ul>
+          <a href="#" class="cta-btn block text-center bg-rose text-white font-semibold py-3 rounded-full hover:bg-rose-dark transition-all shadow-md">
+            立即搶購優惠組
+          </a>
+        </div>
+
+        <!-- 方案 3 -->
+        <div class="border-2 border-gold/20 rounded-2xl p-8 hover:border-gold/50 transition-all">
+          <p class="text-sm text-charcoal/50 mb-2">完整療程</p>
+          <h3 class="font-serif text-2xl font-bold text-charcoal mb-1">頂級蛻變禮盒</h3>
+          <div class="my-4">
+            <span class="text-3xl font-bold text-charcoal">NT$4,980</span>
+            <span class="text-charcoal/40 line-through ml-2 text-sm">NT$8,800</span>
+          </div>
+          <p class="text-xs text-rose font-medium mb-6">省 NT$3,820｜43% OFF</p>
+          <ul class="space-y-3 mb-8">
+            <li class="text-sm text-charcoal/70 flex items-start gap-2"><span class="text-rose">✓</span>煥顏精華水 100ml x3</li>
+            <li class="text-sm text-charcoal/70 flex items-start gap-2"><span class="text-rose">✓</span>玫瑰保濕乳霜 50ml x3</li>
+            <li class="text-sm text-charcoal/70 flex items-start gap-2"><span class="text-rose">✓</span>美肌膠原蛋白飲 90包</li>
+            <li class="text-sm text-charcoal/70 flex items-start gap-2"><span class="text-rose">✓</span>限量精美禮盒包裝</li>
+            <li class="text-sm text-charcoal/70 flex items-start gap-2"><span class="text-rose">✓</span>VIP 線上諮詢資格</li>
+          </ul>
+          <a href="#" class="cta-btn block text-center border-2 border-gold text-gold-dark font-semibold py-3 rounded-full hover:bg-gold hover:text-white transition-all">
+            選擇頂級方案
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       7. FAQ 與零風險保證 — 消除最後疑慮
+  ============================================================ -->
+  <section id="faq" class="py-20 bg-cream">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="text-center mb-14">
+        <p class="text-sm font-medium tracking-[0.3em] text-gold uppercase mb-3">常見問題</p>
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-charcoal">妳的疑問，我們都有答案</h2>
+      </div>
+
+      <!-- FAQ 列表 -->
+      <div class="space-y-4 mb-16">
+        <details class="bg-white rounded-2xl p-6 cursor-pointer group border border-rose/10">
+          <summary class="font-semibold text-charcoal flex justify-between items-center">
+            敏感肌或孕婦可以使用嗎？
+            <span class="text-rose group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="text-charcoal/70 text-sm mt-4 leading-relaxed">我們的保養系列不含酒精、防腐劑、人工香精，皮膚科測試通過，敏感肌也可安心使用。保健食品建議孕婦先諮詢婦產科醫師後再使用。</p>
+        </details>
+
+        <details class="bg-white rounded-2xl p-6 cursor-pointer group border border-rose/10">
+          <summary class="font-semibold text-charcoal flex justify-between items-center">
+            多久才會看到效果？
+            <span class="text-rose group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="text-charcoal/70 text-sm mt-4 leading-relaxed">根據我們的用戶追蹤調查，大部分人在 7-14 天內就能感受到肌膚水潤度提升，28 天後膚色提亮與細紋淡化效果最為顯著。個人體質不同，結果會有差異。</p>
+        </details>
+
+        <details class="bg-white rounded-2xl p-6 cursor-pointer group border border-rose/10">
+          <summary class="font-semibold text-charcoal flex justify-between items-center">
+            可以和我現在用的保養品一起使用嗎？
+            <span class="text-rose group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="text-charcoal/70 text-sm mt-4 leading-relaxed">可以。我們的產品設計上具有高度相容性，建議按照化妝水→精華→乳霜的基礎步驟疊加使用，效果更佳。</p>
+        </details>
+
+        <details class="bg-white rounded-2xl p-6 cursor-pointer group border border-rose/10">
+          <summary class="font-semibold text-charcoal flex justify-between items-center">
+            如果用了沒效果可以退款嗎？
+            <span class="text-rose group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="text-charcoal/70 text-sm mt-4 leading-relaxed">可以！我們提供 30 天無條件退款保證。如果妳在 30 天內對產品不滿意，直接聯絡我們的客服，全額退款，不需要任何理由。</p>
+        </details>
+
+        <details class="bg-white rounded-2xl p-6 cursor-pointer group border border-rose/10">
+          <summary class="font-semibold text-charcoal flex justify-between items-center">
+            保健食品是否通過衛福部審核？
+            <span class="text-rose group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="text-charcoal/70 text-sm mt-4 leading-relaxed">是的，全系列保健食品皆通過 SGS 第三方檢驗，符合衛福部相關規範，包裝標示完整，妳可以安心食用。</p>
+        </details>
+      </div>
+
+      <!-- 零風險保證 -->
+      <div class="bg-gradient-to-r from-rose-light/40 to-gold-light/30 rounded-3xl p-10 text-center border border-rose/20">
+        <div class="text-5xl mb-4">🛡️</div>
+        <h3 class="font-serif text-2xl font-bold text-charcoal mb-3">30 天零風險完全保證</h3>
+        <p class="text-charcoal/70 max-w-2xl mx-auto leading-relaxed">
+          我們對自己的產品有 100% 的信心。購買後 30 天內，無論任何原因不滿意，<strong>全額退款，不扣任何手續費</strong>。妳唯一損失的，只是比別人早認識到好保養品的時間。
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       8. 最後 CTA — 強力召喚行動，製造緊迫感
+  ============================================================ -->
+  <section id="final-cta" class="py-24 bg-gradient-to-br from-charcoal via-charcoal to-charcoal/90 text-white relative overflow-hidden">
+    <!-- 裝飾元素 -->
+    <div class="absolute top-0 left-0 w-full h-full">
+      <div class="absolute top-10 left-10 w-64 h-64 rounded-full bg-rose opacity-5"></div>
+      <div class="absolute bottom-10 right-10 w-48 h-48 rounded-full bg-gold opacity-10"></div>
+    </div>
+
+    <div class="relative z-10 max-w-3xl mx-auto px-6 text-center">
+      <p class="text-sm font-medium tracking-[0.3em] text-gold uppercase mb-4">限時優惠</p>
+      <h2 class="font-serif text-3xl md:text-5xl font-bold mb-6 leading-tight">
+        妳的蛻變，<br />從今天開始
+      </h2>
+      <p class="text-white/70 text-lg mb-8 max-w-xl mx-auto">
+        超過 12,000 位女性已經改變了她們的肌膚故事。現在輪到妳了。限時優惠即將結束，把握最後機會。
+      </p>
+
+      <!-- 倒數計時（再次強調） -->
+      <div class="flex justify-center gap-4 mb-10">
+        <div class="bg-white/10 rounded-xl px-6 py-3 text-center">
+          <span id="countdown-hours-2" class="block text-2xl font-bold text-gold">00</span>
+          <span class="text-xs text-white/40">小時</span>
+        </div>
+        <div class="bg-white/10 rounded-xl px-6 py-3 text-center">
+          <span id="countdown-minutes-2" class="block text-2xl font-bold text-gold">00</span>
+          <span class="text-xs text-white/40">分鐘</span>
+        </div>
+        <div class="bg-white/10 rounded-xl px-6 py-3 text-center">
+          <span id="countdown-seconds-2" class="block text-2xl font-bold text-gold">00</span>
+          <span class="text-xs text-white/40">秒</span>
+        </div>
+      </div>
+
+      <!-- 限量庫存提示 -->
+      <div class="mb-8 max-w-xs mx-auto">
+        <div class="flex justify-between text-xs text-white/50 mb-2">
+          <span>今日限量優惠庫存</span>
+          <span class="text-rose font-medium">僅剩 23 組</span>
+        </div>
+        <div class="bg-white/10 rounded-full h-2.5 overflow-hidden">
+          <div class="bg-gradient-to-r from-rose to-gold h-2.5 rounded-full" style="width: 77%;"></div>
+        </div>
+        <p class="text-xs text-rose/80 mt-2 font-medium">⚠ 已售出 77%，售完即恢復原價！</p>
+      </div>
+
+      <a href="#pricing" class="cta-btn inline-block bg-rose text-white font-bold px-14 py-5 rounded-full text-lg shadow-2xl hover:bg-rose-dark transition-all duration-300 hover:-translate-y-1 hover:shadow-rose/30">
+        立即搶購，享限時優惠
+      </a>
+
+      <p class="mt-6 text-white/40 text-sm">🔒 安全付款 ｜ 30 天退款保證 ｜ 免費宅配到府</p>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       Footer
+  ============================================================ -->
+  <footer class="bg-charcoal text-white/40 text-xs py-8 text-center">
+    <p class="mb-2">© 2026 煥顏美研所｜保留所有權利</p>
+    <p>隱私權政策｜服務條款｜聯絡我們</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
