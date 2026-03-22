@@ -2,6 +2,10 @@
 
 **shop-4-cleaning** 是「作品集任務 A」的第四個子專案，主題為**居家清潔**。
 
+## Live Demo
+
+**[https://shop-4-cleaning.vercel.app](https://shop-4-cleaning.vercel.app)**
+
 ## 專案資訊
 
 | 項目 | 內容 |
@@ -11,6 +15,7 @@
 | 語言 | 繁體中文 |
 | 框架 | 純 HTML + Tailwind CSS CDN |
 | 部署 | Vercel（獨立網址） |
+| Live Demo | https://shop-4-cleaning.vercel.app |
 
 ## Landing Page 版塊結構
 
