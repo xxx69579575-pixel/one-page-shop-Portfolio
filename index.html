@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>知識加速器｜頂尖線上課程平台</title>
+  <meta name="description" content="用最快的方式習得市場最需要的技能，讓知識真正轉化為收入。" />
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy:      '#0D1B3E',
+              navyLight: '#1A2F5E',
+              gold:      '#F5A623',
+              goldLight: '#FFD166',
+              dark:      '#090E1F',
+              light:     '#F0F4FF',
+            }
+          },
+          fontFamily: {
+            sans: ['"Noto Sans TC"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="font-sans bg-white text-gray-800 antialiased">
+
+  <!-- ============================================================
+       1. HERO — 首屏吸引目光
+  ============================================================ -->
+  <section id="hero" class="relative min-h-screen flex items-center bg-brand-navy overflow-hidden">
+    <!-- 背景裝飾 -->
+    <div class="absolute inset-0 bg-gradient-to-br from-brand-dark via-brand-navy to-brand-navyLight opacity-90"></div>
+    <div class="absolute top-0 right-0 w-96 h-96 bg-brand-gold opacity-10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+    <div class="absolute bottom-0 left-0 w-72 h-72 bg-brand-goldLight opacity-10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>
+
+    <div class="relative z-10 container mx-auto px-6 py-24 text-center">
+      <!-- 標籤 -->
+      <span class="inline-block px-4 py-1.5 mb-6 text-sm font-semibold text-brand-gold border border-brand-gold rounded-full tracking-widest uppercase">
+        限時早鳥優惠 · 名額剩餘 <span id="seats-left" class="font-bold">23</span> 席
+      </span>
+
+      <h1 class="text-4xl md:text-6xl font-black text-white leading-tight mb-6">
+        30 天掌握高薪技能<br />
+        <span class="text-brand-gold">讓知識為你賺錢</span>
+      </h1>
+
+      <p class="max-w-2xl mx-auto text-lg md:text-xl text-blue-200 mb-10">
+        超過 12,000 位學員實證的知識付費課程，從零基礎到接案接單，
+        一套系統帶你快速突破收入天花板。
+      </p>
+
+      <!-- 倒數計時 -->
+      <div class="flex justify-center gap-4 mb-10">
+        <div class="countdown-box">
+          <span id="cd-days" class="countdown-num">03</span>
+          <span class="countdown-label">天</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-box">
+          <span id="cd-hours" class="countdown-num">00</span>
+          <span class="countdown-label">小時</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-box">
+          <span id="cd-minutes" class="countdown-num">00</span>
+          <span class="countdown-label">分鐘</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-box">
+          <span id="cd-seconds" class="countdown-num">00</span>
+          <span class="countdown-label">秒</span>
+        </div>
+      </div>
+
+      <a href="#pricing"
+         class="cta-btn inline-block px-10 py-4 rounded-full bg-brand-gold text-brand-navy font-black text-lg shadow-lg hover:bg-brand-goldLight transition-colors"
+         data-cta="hero">
+        立即搶佔早鳥名額 →
+      </a>
+
+      <p class="mt-4 text-sm text-blue-300">✓ 30 天無條件退款保證　✓ 終身觀看權限　✓ 專屬學員社群</p>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       2. 痛點共鳴 — 讓訪客說「這說的就是我！」
+  ============================================================ -->
+  <section id="pain-points" class="py-24 bg-brand-light">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl md:text-4xl font-black text-brand-navy mb-4">
+          你是否也有這些困境？
+        </h2>
+        <p class="text-gray-500 max-w-xl mx-auto">
+          超過 80% 的上班族都曾陷入這些瓶頸，卻不知道出路在哪裡。
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <!-- 痛點卡片 -->
+        <div class="pain-card">
+          <span class="pain-icon">😩</span>
+          <h3 class="font-bold text-lg mb-2">薪水多年沒有漲幅</h3>
+          <p>每個月領一樣的薪水，努力工作卻看不到加薪的希望，生活開銷壓力越來越大。</p>
+        </div>
+        <div class="pain-card">
+          <span class="pain-icon">🌀</span>
+          <h3 class="font-bold text-lg mb-2">想學新技能卻不知從何開始</h3>
+          <p>網路上資訊太多太雜，自學容易走彎路，花了大量時間卻沒有系統化的成果。</p>
+        </div>
+        <div class="pain-card">
+          <span class="pain-icon">📚</span>
+          <h3 class="font-bold text-lg mb-2">買了很多課程卻從未完課</h3>
+          <p>購買課程的當下很興奮，但缺乏學習動力與監督機制，課程最後積灰塵。</p>
+        </div>
+        <div class="pain-card">
+          <span class="pain-icon">⏰</span>
+          <h3 class="font-bold text-lg mb-2">下班後根本沒時間學習</h3>
+          <p>白天工作已精疲力竭，晚上還要顧家庭，完全擠不出時間進修提升自己。</p>
+        </div>
+        <div class="pain-card">
+          <span class="pain-icon">💸</span>
+          <h3 class="font-bold text-lg mb-2">副業收入難以突破</h3>
+          <p>嘗試過各種副業，但沒有核心技能支撐，收入始終停滯在幾千元無法成長。</p>
+        </div>
+        <div class="pain-card">
+          <span class="pain-icon">🤷</span>
+          <h3 class="font-bold text-lg mb-2">不確定學了能不能真的賺錢</h3>
+          <p>怕投資白費，不知道學完這些技能到底能接到什麼案子、能賺多少錢。</p>
+        </div>
+      </div>
+
+      <p class="text-center mt-10 text-brand-navy font-semibold text-lg">
+        如果你中了 2 項以上，這套課程就是為你而設計的。
+      </p>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       3. 解決方案 — 展示獨特方法論
+  ============================================================ -->
+  <section id="solution" class="py-24 bg-brand-navy text-white">
+    <div class="container mx-auto px-6">
+      <div class="max-w-4xl mx-auto text-center mb-16">
+        <span class="text-brand-gold font-semibold tracking-widest uppercase text-sm">我們的方法</span>
+        <h2 class="text-3xl md:text-4xl font-black mt-3 mb-6">
+          「學了就能用」的三步驟系統
+        </h2>
+        <p class="text-blue-200 text-lg">
+          我們不教理論，我們教你可以立刻執行的實戰框架。<br />
+          從第一堂課開始，你就在建立真實可變現的技能組合。
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div class="solution-step">
+          <div class="step-num">01</div>
+          <h3 class="text-xl font-bold text-brand-gold mb-3">精準定位你的利基技能</h3>
+          <p class="text-blue-200">透過市場需求分析工具，找出你最有優勢且市場最需要的技能方向，不再盲目學習。</p>
+        </div>
+        <div class="solution-step">
+          <div class="step-num">02</div>
+          <h3 class="text-xl font-bold text-brand-gold mb-3">結構化速成訓練營</h3>
+          <p class="text-blue-200">每日 30 分鐘的微課程設計，搭配即時作業回饋，讓忙碌的你也能持續進步、看到成效。</p>
+        </div>
+        <div class="solution-step">
+          <div class="step-num">03</div>
+          <h3 class="text-xl font-bold text-brand-gold mb-3">實戰接案變現指南</h3>
+          <p class="text-blue-200">手把手教你建立作品集、開設報價單、找到第一個客戶，讓技能直接轉化為收入。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       4. 核心利益與功能 — 課程亮點
+  ============================================================ -->
+  <section id="features" class="py-24 bg-white">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-16">
+        <span class="text-brand-gold font-semibold tracking-widest uppercase text-sm">課程內容</span>
+        <h2 class="text-3xl md:text-4xl font-black text-brand-navy mt-3 mb-4">
+          你將獲得的完整學習資源
+        </h2>
+        <p class="text-gray-500 max-w-xl mx-auto">
+          不只是影片，而是一套完整的知識變現生態系統。
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <div class="feature-item">
+          <div class="feature-icon">🎥</div>
+          <div>
+            <h3 class="font-bold text-lg text-brand-navy mb-1">60+ 堂高密度影片課程</h3>
+            <p class="text-gray-600">每堂 10-20 分鐘精煉設計，可手機平板隨時觀看，終身不過期。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">📋</div>
+          <div>
+            <h3 class="font-bold text-lg text-brand-navy mb-1">可直接套用的模板工具包</h3>
+            <p class="text-gray-600">提案信模板、報價單範本、作品集頁面模板，下載即用節省大量時間。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">👥</div>
+          <div>
+            <h3 class="font-bold text-lg text-brand-navy mb-1">專屬私密學員社群</h3>
+            <p class="text-gray-600">加入 5,000+ 位同學的 Discord，互相交流資源、推薦案源、共同成長。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🧑‍🏫</div>
+          <div>
+            <h3 class="font-bold text-lg text-brand-navy mb-1">每月 Live 答疑直播</h3>
+            <p class="text-gray-600">講師每月親自線上答疑，解決你在實戰中遇到的真實問題。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">📊</div>
+          <div>
+            <h3 class="font-bold text-lg text-brand-navy mb-1">學習進度追蹤系統</h3>
+            <p class="text-gray-600">視覺化進度儀表板，清楚掌握學習狀態，達成里程碑自動解鎖獎勵。</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🏆</div>
+          <div>
+            <h3 class="font-bold text-lg text-brand-navy mb-1">官方結業認證書</h3>
+            <p class="text-gray-600">完成課程可獲得電子認證書，放上 LinkedIn 強化個人品牌與市場競爭力。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       5. 信任背書 — 社會證明與學員見證
+  ============================================================ -->
+  <section id="trust" class="py-24 bg-brand-light">
+    <div class="container mx-auto px-6">
+      <!-- 數字指標 -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto mb-20 text-center">
+        <div class="trust-stat">
+          <span class="trust-num">12,000+</span>
+          <span class="trust-label">學員已完課</span>
+        </div>
+        <div class="trust-stat">
+          <span class="trust-num">4.9 ★</span>
+          <span class="trust-label">課程平均評分</span>
+        </div>
+        <div class="trust-stat">
+          <span class="trust-num">73%</span>
+          <span class="trust-label">學員 3 個月內接到第一筆案</span>
+        </div>
+        <div class="trust-stat">
+          <span class="trust-num">NT$38,000</span>
+          <span class="trust-label">學員平均月增收入</span>
+        </div>
+      </div>
+
+      <!-- 學員見證 -->
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-black text-brand-navy">學員真實心聲</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <div class="testimonial-card">
+          <div class="stars mb-3">★★★★★</div>
+          <p class="text-gray-700 mb-4 italic">
+            「報名前我完全不懂接案，3 個月後月收入多了 NT$42,000，
+            完全超出我的預期！課程內容非常實用，不是那種空洞的理論。」
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-brand-gold flex items-center justify-center text-white font-bold">陳</div>
+            <div>
+              <p class="font-semibold text-brand-navy">陳小芸</p>
+              <p class="text-sm text-gray-500">上班族 → 斜槓接案者</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars mb-3">★★★★★</div>
+          <p class="text-gray-700 mb-4 italic">
+            「以前買了好多課程都沒有完課，但這個系統每天只需要 30 分鐘，
+            而且馬上有作業印證所學，我終於完成了第一套完整課程！」
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-brand-gold flex items-center justify-center text-white font-bold">林</div>
+            <div>
+              <p class="font-semibold text-brand-navy">林志傑</p>
+              <p class="text-sm text-gray-500">工程師 → 課程完課率 100%</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars mb-3">★★★★★</div>
+          <p class="text-gray-700 mb-4 italic">
+            「社群真的是最大的資產！透過學員介紹，
+            我在結業後一個月就拿到一個 NT$28,000 的設計案，根本回本了。」
+          </p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-brand-gold flex items-center justify-center text-white font-bold">黃</div>
+            <div>
+              <p class="font-semibold text-brand-navy">黃雅婷</p>
+              <p class="text-sm text-gray-500">全職媽媽 → 自由工作者</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 媒體露出 -->
+      <div class="text-center mt-16">
+        <p class="text-sm text-gray-400 uppercase tracking-widest mb-6">媒體報導 / 合作夥伴</p>
+        <div class="flex flex-wrap justify-center gap-8 opacity-50">
+          <span class="text-xl font-black text-gray-400">經濟日報</span>
+          <span class="text-xl font-black text-gray-400">商業周刊</span>
+          <span class="text-xl font-black text-gray-400">遠見雜誌</span>
+          <span class="text-xl font-black text-gray-400">天下學習</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       6. 產品方案與價格 — 清晰的購買決策
+  ============================================================ -->
+  <section id="pricing" class="py-24 bg-brand-navy text-white">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-16">
+        <span class="text-brand-gold font-semibold tracking-widest uppercase text-sm">方案選擇</span>
+        <h2 class="text-3xl md:text-4xl font-black mt-3 mb-4">選擇最適合你的方案</h2>
+        <p class="text-blue-200">所有方案均含 30 天無條件退款保證</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+
+        <!-- 方案一：入門 -->
+        <div class="pricing-card">
+          <h3 class="text-lg font-bold text-brand-gold mb-2">入門自學版</h3>
+          <div class="pricing-price">
+            <span class="line-through text-blue-400 text-base">NT$4,980</span><br />
+            <span class="text-4xl font-black text-white">NT$1,980</span>
+          </div>
+          <ul class="pricing-features">
+            <li>✓ 全部 60 堂影片課程</li>
+            <li>✓ 學習進度追蹤系統</li>
+            <li>✓ 官方結業認證書</li>
+            <li class="opacity-40">✗ 私密學員社群</li>
+            <li class="opacity-40">✗ 模板工具包</li>
+            <li class="opacity-40">✗ 每月 Live 答疑</li>
+          </ul>
+          <a href="#" class="pricing-btn-outline cta-btn" data-cta="pricing-starter">選擇此方案</a>
+        </div>
+
+        <!-- 方案二：推薦（含標籤） -->
+        <div class="pricing-card pricing-featured relative">
+          <span class="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 bg-brand-gold text-brand-navy text-sm font-black rounded-full">最多人選擇</span>
+          <h3 class="text-lg font-bold text-brand-gold mb-2">實戰變現版</h3>
+          <div class="pricing-price">
+            <span class="line-through text-blue-400 text-base">NT$9,800</span><br />
+            <span class="text-4xl font-black text-white">NT$3,980</span>
+          </div>
+          <ul class="pricing-features">
+            <li>✓ 全部 60 堂影片課程</li>
+            <li>✓ 學習進度追蹤系統</li>
+            <li>✓ 官方結業認證書</li>
+            <li>✓ 私密學員社群（永久）</li>
+            <li>✓ 模板工具包（15 份）</li>
+            <li class="opacity-40">✗ 每月 Live 答疑</li>
+          </ul>
+          <a href="#" class="pricing-btn-gold cta-btn" data-cta="pricing-pro">立即報名 →</a>
+        </div>
+
+        <!-- 方案三：旗艦 -->
+        <div class="pricing-card">
+          <h3 class="text-lg font-bold text-brand-gold mb-2">旗艦全能版</h3>
+          <div class="pricing-price">
+            <span class="line-through text-blue-400 text-base">NT$19,800</span><br />
+            <span class="text-4xl font-black text-white">NT$7,980</span>
+          </div>
+          <ul class="pricing-features">
+            <li>✓ 全部 60 堂影片課程</li>
+            <li>✓ 學習進度追蹤系統</li>
+            <li>✓ 官方結業認證書</li>
+            <li>✓ 私密學員社群（永久）</li>
+            <li>✓ 模板工具包（30 份）</li>
+            <li>✓ 每月 Live 答疑（12 場）</li>
+          </ul>
+          <a href="#" class="pricing-btn-outline cta-btn" data-cta="pricing-elite">選擇此方案</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       7. FAQ 與零風險保證
+  ============================================================ -->
+  <section id="faq" class="py-24 bg-white">
+    <div class="container mx-auto px-6 max-w-3xl">
+      <div class="text-center mb-14">
+        <h2 class="text-3xl md:text-4xl font-black text-brand-navy mb-4">常見問題</h2>
+        <p class="text-gray-500">還有疑慮？這裡有最常見問題的解答。</p>
+      </div>
+
+      <div class="space-y-4 mb-16">
+        <details class="faq-item">
+          <summary class="faq-q">我完全沒有基礎，可以學嗎？</summary>
+          <div class="faq-a">
+            當然可以！課程從零開始設計，每個概念都有逐步拆解，
+            不需要任何前置知識，只要有一台電腦和學習的心就夠了。
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">課程有期限嗎？</summary>
+          <div class="faq-a">
+            購買後終身可存取，包含未來的課程更新內容。
+            你可以按照自己的進度學習，沒有任何時間壓力。
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">每天需要投入多少時間？</summary>
+          <div class="faq-a">
+            建議每天 30-60 分鐘，每週 5 天。
+            課程設計成忙碌上班族也能輕鬆融入日常。
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">學完真的能接到案子嗎？</summary>
+          <div class="faq-a">
+            我們有超過 73% 的學員在完課後 3 個月內成功接到第一筆案子。
+            課程最後一個模組就是專門的「實戰接案攻略」，
+            從找客戶到報價談判，全部手把手帶你做。
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">退款政策是什麼？</summary>
+          <div class="faq-a">
+            購買後 30 天內，如果你覺得課程不適合你，
+            無需說明理由，直接聯絡我們即可全額退款，沒有任何條件限制。
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">可以用手機或平板觀看嗎？</summary>
+          <div class="faq-a">
+            完全可以！我們的平台支援所有裝置，iOS、Android 皆可流暢使用，
+            甚至支援影片下載離線觀看（限旗艦方案）。
+          </div>
+        </details>
+      </div>
+
+      <!-- 零風險保證 -->
+      <div class="guarantee-box text-center">
+        <div class="text-5xl mb-4">🛡️</div>
+        <h3 class="text-2xl font-black text-brand-navy mb-3">30 天零風險保證</h3>
+        <p class="text-gray-600 max-w-lg mx-auto">
+          我們對課程品質有絕對信心。購買後 30 天內，
+          如果你不滿意——無論任何理由——我們承諾 100% 全額退款。
+          你唯一的風險，就是錯過這個改變收入的機會。
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       8. 最後 CTA — 最終行動呼籲
+  ============================================================ -->
+  <section id="final-cta" class="py-24 bg-gradient-to-br from-brand-dark via-brand-navy to-brand-navyLight text-white text-center">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl md:text-5xl font-black mb-6 leading-tight">
+        你距離第一筆知識變現收入<br />
+        <span class="text-brand-gold">只差這一步</span>
+      </h2>
+      <p class="text-blue-200 text-lg max-w-2xl mx-auto mb-10">
+        早鳥優惠僅剩 <strong class="text-white" id="seats-left-2">23</strong> 個名額，
+        一旦額滿即恢復原價。現在加入，30 天後的你將感謝今天做出的決定。
+      </p>
+
+      <!-- 倒數計時（重複） -->
+      <div class="flex justify-center gap-4 mb-10">
+        <div class="countdown-box">
+          <span id="cd-days-2" class="countdown-num">03</span>
+          <span class="countdown-label">天</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-box">
+          <span id="cd-hours-2" class="countdown-num">00</span>
+          <span class="countdown-label">小時</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-box">
+          <span id="cd-minutes-2" class="countdown-num">00</span>
+          <span class="countdown-label">分鐘</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-box">
+          <span id="cd-seconds-2" class="countdown-num">00</span>
+          <span class="countdown-label">秒</span>
+        </div>
+      </div>
+
+      <a href="#pricing"
+         class="cta-btn inline-block px-12 py-5 rounded-full bg-brand-gold text-brand-navy font-black text-xl shadow-xl hover:bg-brand-goldLight transition-colors"
+         data-cta="final">
+        搶佔早鳥名額，立即報名 →
+      </a>
+      <p class="mt-5 text-sm text-blue-300">✓ 30 天退款保證　✓ 終身觀看　✓ 馬上開始學習</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-brand-dark text-blue-300 text-sm text-center py-8">
+    <p>&copy; 2026 知識加速器. All rights reserved.</p>
+    <p class="mt-1">
+      <a href="#" class="hover:text-white">隱私政策</a>　|
+      <a href="#" class="hover:text-white">服務條款</a>　|
+      <a href="mailto:support@example.com" class="hover:text-white">聯絡我們</a>
+    </p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "shop-3-digital",
+  "version": "1.0.0",
+  "description": "知識付費與線上課程一頁式銷售頁",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve . -l 3003",
+    "build": "echo 'Static site — no build step required. Copy dist/ manually or use Vercel.' && exit 0",
+    "preview": "npx serve . -l 4003"
+  },
+  "keywords": ["landing-page", "online-course", "knowledge", "taiwan"],
+  "license": "UNLICENSED"
+}
