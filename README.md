@@ -30,6 +30,10 @@ npm install -g serve
 npm run dev
 ```
 
+## Live Demo
+
+https://shop-3-digital.vercel.app
+
 ## 部署
 - 推薦部署至 **Vercel**（零設定靜態站）
 - 執行 `/deploy_vercel` 指令自動部署
